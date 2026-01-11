@@ -1,0 +1,63 @@
+
+---
+import '../styles/global.css';
+import DiffViewer from '../components/DiffViewer.astro';
+import { diffs } from '../data/diffs';
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <title>FDA Guidance Diff</title>
+  </head>
+  <body class="bg-stone-50 min-h-screen py-12 px-4 md:px-8 text-stone-900 font-sans selection:bg-stone-200">
+    <div class="max-w-5xl mx-auto">
+      <header class="mb-12 text-center">
+        <div class="inline-block px-3 py-1 mb-3 text-xs font-bold tracking-widest text-stone-500 uppercase border border-stone-200 rounded-full bg-white">
+          Portfolio Project
+        </div>
+        <h1 class="text-4xl md:text-5xl font-serif tracking-tight text-stone-900 mb-4">
+          FDA Guidance Diff
+        </h1>
+        <p class="text-lg text-stone-500 max-w-2xl mx-auto leading-relaxed">
+          Semantic comparison for FDA regulatory guidance. Unlike raw text diffs, this tool classifies
+          <em>how</em> requirements changed—stricter, clarified, expanded—so regulatory teams know what matters.
+        </p>
+      </header>
+
+      <!-- How It Works Section -->
+      <section class="mb-12 p-6 bg-white border border-stone-200 rounded-xl">
+        <h2 class="text-xl font-serif text-stone-900 mb-4">How It Works</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm">
+          <div>
+            <div class="font-semibold text-stone-800 mb-1">1. Chunk & Parse</div>
+            <p class="text-stone-500">PDFs are parsed with pymupdf and split into semantic chunks using FDA section patterns (parent-child hierarchy).</p>
+          </div>
+          <div>
+            <div class="font-semibold text-stone-800 mb-1">2. Align with BM25</div>
+            <p class="text-stone-500">Sparse retrieval (BM25) matches chunks across document versions. Achieves 0.915 MRR on labeled ground truth.</p>
+          </div>
+          <div>
+            <div class="font-semibold text-stone-800 mb-1">3. Classify with LLM</div>
+            <p class="text-stone-500">Matched pairs are classified by Gemini 2.5 Flash into change types. Validated against law firm analyses.</p>
+          </div>
+        </div>
+      </section>
+
+      <main>
+        <DiffViewer data={diffs} />
+      </main>
+
+      <footer class="mt-16 text-center text-sm text-stone-400">
+        <p>Built by Tanay Venkata</p>
+      </footer>
+    </div>
+  </body>
+</html>

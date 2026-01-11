@@ -1,0 +1,4527 @@
+[
+  {
+    "query": "What are the Software Bill of Materials (SBOM) requirements?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec12",
+        "doc_id": "cybersecurity_2025",
+        "heading": "3. Software Bill of Materials (SBOM) (Section 524B(b)(3))",
+        "pages": [
+          39
+        ]
+      }
+    ],
+    "source": "seed_query",
+    "notes": "Fixed: Ensured sec12 is present",
+    "reviewed": true
+  },
+  {
+    "query": "What is the Secure Product Development Framework (SPDF)?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2025_sec2",
+        "doc_id": "cybersecurity_2025",
+        "heading": "III. Background",
+        "pages": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec3",
+        "doc_id": "cybersecurity_2025",
+        "heading": "IV. General Principles",
+        "pages": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      }
+    ],
+    "source": "seed_query",
+    "notes": "Fixed: Added sec4 (main SPDF section)",
+    "reviewed": true
+  },
+  {
+    "query": "What is the scope of this cybersecurity guidance?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec2",
+        "doc_id": "cybersecurity_2014",
+        "heading": "2. Scope",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec1",
+        "doc_id": "cybersecurity_2025",
+        "heading": "II. Scope",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec3",
+        "doc_id": "cybersecurity_2025",
+        "heading": "IV. General Principles",
+        "pages": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    ],
+    "source": "seed_query",
+    "notes": "Exists in both, expanded in 2023",
+    "reviewed": true
+  },
+  {
+    "query": "What are the cybersecurity documentation requirements for premarket submissions?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec6",
+        "doc_id": "cybersecurity_2014",
+        "heading": "6. Cybersecurity Documentation",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec1",
+        "doc_id": "cybersecurity_2025",
+        "heading": "II. Scope",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec3",
+        "doc_id": "cybersecurity_2025",
+        "heading": "IV. General Principles",
+        "pages": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    ],
+    "source": "seed_query",
+    "notes": "Exists in both, significantly expanded",
+    "reviewed": true
+  },
+  {
+    "query": "What vulnerability and penetration testing is required?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec5",
+        "doc_id": "cybersecurity_2025",
+        "heading": "VI. Cybersecurity Transparency",
+        "pages": [
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    ],
+    "source": "seed_query",
+    "notes": "NEW/EXPANDED in 2023",
+    "reviewed": true
+  },
+  {
+    "query": "What are the cybersecurity labeling requirements?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2025_sec3",
+        "doc_id": "cybersecurity_2025",
+        "heading": "IV. General Principles",
+        "pages": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      }
+    ],
+    "source": "seed_query",
+    "notes": "NEW/EXPANDED in 2023",
+    "reviewed": true
+  },
+  {
+    "query": "What is a cyber device under Section 524B?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2025_sec2",
+        "doc_id": "cybersecurity_2025",
+        "heading": "III. Background",
+        "pages": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec3",
+        "doc_id": "cybersecurity_2025",
+        "heading": "IV. General Principles",
+        "pages": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    ],
+    "source": "seed_query",
+    "notes": "NEW in 2023 - regulatory definition",
+    "reviewed": true
+  },
+  {
+    "query": "What recognized standards should be referenced for cybersecurity?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec5",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Cybersecurity Functions",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec18",
+        "doc_id": "cybersecurity_2014",
+        "heading": "6. IEC, /TR 62443-3-1 Edition 1.0 2009-07 - Industrial communication networks -",
+        "pages": [
+          9
+        ]
+      }
+    ],
+    "source": "seed_query",
+    "notes": "Fixed: Removed irrelevant sections (sec15, sec16)",
+    "reviewed": true
+  },
+  {
+    "query": "Why has the FDA developed this cybersecurity guidance document?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec2",
+        "doc_id": "cybersecurity_2014",
+        "heading": "2. Scope",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec1",
+    "reviewed": true
+  },
+  {
+    "query": "Does this guidance document establish legally enforceable responsibilities for medical device manufacturers?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec2",
+        "doc_id": "cybersecurity_2014",
+        "heading": "2. Scope",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec3",
+        "doc_id": "cybersecurity_2025",
+        "heading": "IV. General Principles",
+        "pages": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec1",
+    "reviewed": true
+  },
+  {
+    "query": "Which types of premarket submissions are covered by this cybersecurity guidance?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec2",
+        "doc_id": "cybersecurity_2014",
+        "heading": "2. Scope",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec10",
+        "doc_id": "cybersecurity_2025",
+        "heading": "1. Plans and Procedures (Section 524B(b)(1))",
+        "pages": [
+          36,
+          37,
+          38
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec2",
+    "reviewed": true
+  },
+  {
+    "query": "What is the primary objective of effective cybersecurity management as outlined in this guidance?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec2",
+        "doc_id": "cybersecurity_2014",
+        "heading": "2. Scope",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec6",
+        "doc_id": "cybersecurity_2014",
+        "heading": "6. Cybersecurity Documentation",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec2",
+    "reviewed": true
+  },
+  {
+    "query": "How does the FDA define 'Confidentiality' in the context of medical device cybersecurity?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec3",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. Definitions",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec4",
+        "doc_id": "cybersecurity_2014",
+        "heading": "4. General Principles",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec10",
+        "doc_id": "cybersecurity_2025",
+        "heading": "1. Plans and Procedures (Section 524B(b)(1))",
+        "pages": [
+          36,
+          37,
+          38
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec3",
+    "reviewed": true
+  },
+  {
+    "query": "What is the FDA's definition of 'Cybersecurity' as it applies to medical devices?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec3",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. Definitions",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec1",
+        "doc_id": "cybersecurity_2025",
+        "heading": "II. Scope",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec2",
+        "doc_id": "cybersecurity_2025",
+        "heading": "III. Background",
+        "pages": [
+          7,
+          8,
+          9
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec3",
+    "reviewed": true
+  },
+  {
+    "query": "What specific elements should manufacturers address in their cybersecurity vulnerability and management approach as part of software validation and risk analysis?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec4",
+        "doc_id": "cybersecurity_2014",
+        "heading": "4. General Principles",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec5",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Cybersecurity Functions",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec3",
+        "doc_id": "cybersecurity_2025",
+        "heading": "IV. General Principles",
+        "pages": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec4",
+    "reviewed": true
+  },
+  {
+    "query": "When should manufacturers address cybersecurity during the lifecycle of a medical device to achieve more robust and efficient mitigation of patient risks?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec4",
+        "doc_id": "cybersecurity_2014",
+        "heading": "4. General Principles",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec5",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Cybersecurity Functions",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec4",
+    "reviewed": true
+  },
+  {
+    "query": "What cybersecurity framework core functions does the FDA recommend medical device manufacturers consider to guide their cybersecurity activities?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec5",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Cybersecurity Functions",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec3",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. Definitions",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec16",
+        "doc_id": "cybersecurity_2025",
+        "heading": "E. Reasonable Assurance of Cybersecurity of Cyber",
+        "pages": [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec5",
+    "reviewed": true
+  },
+  {
+    "query": "What factors should medical device manufacturers consider when determining the extent to which security controls are needed for a connected medical device?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec5",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Cybersecurity Functions",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec3",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. Definitions",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec3",
+        "doc_id": "cybersecurity_2025",
+        "heading": "IV. General Principles",
+        "pages": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec5",
+    "reviewed": true
+  },
+  {
+    "query": "What type of documentation does the FDA recommend I submit in my premarket submission regarding cybersecurity?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec6",
+        "doc_id": "cybersecurity_2014",
+        "heading": "6. Cybersecurity Documentation",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec1",
+        "doc_id": "cybersecurity_2025",
+        "heading": "II. Scope",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec3",
+        "doc_id": "cybersecurity_2025",
+        "heading": "IV. General Principles",
+        "pages": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec6",
+    "reviewed": true
+  },
+  {
+    "query": "What foundational elements are these cybersecurity documentation recommendations predicated upon?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec6",
+        "doc_id": "cybersecurity_2014",
+        "heading": "6. Cybersecurity Documentation",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec4",
+        "doc_id": "cybersecurity_2014",
+        "heading": "4. General Principles",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec3",
+        "doc_id": "cybersecurity_2025",
+        "heading": "IV. General Principles",
+        "pages": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec6",
+    "reviewed": true
+  },
+  {
+    "query": "What specific cybersecurity risks were considered during the design phase of the medical device?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec4",
+        "doc_id": "cybersecurity_2014",
+        "heading": "4. General Principles",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec7",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Hazard analysis, mitigations, and design considerations pertaining to intentional and",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec7",
+    "reviewed": true
+  },
+  {
+    "query": "Can you provide a detailed list and justification for all cybersecurity controls implemented in the device?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec5",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Cybersecurity Functions",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec4",
+        "doc_id": "cybersecurity_2014",
+        "heading": "4. General Principles",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec7",
+    "reviewed": true
+  },
+  {
+    "query": "Does the FDA expect to see a traceability matrix that connects implemented cybersecurity controls to identified cybersecurity risks?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec8",
+        "doc_id": "cybersecurity_2014",
+        "heading": "2. A traceability matrix that links your actual cybersecurity controls to the",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec3",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. Definitions",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec16",
+        "doc_id": "cybersecurity_2025",
+        "heading": "E. Reasonable Assurance of Cybersecurity of Cyber",
+        "pages": [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec8",
+    "reviewed": true
+  },
+  {
+    "query": "What specific documentation should be included to demonstrate the relationship between our cybersecurity controls and the cybersecurity risks considered during development?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec4",
+        "doc_id": "cybersecurity_2014",
+        "heading": "4. General Principles",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec7",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Hazard analysis, mitigations, and design considerations pertaining to intentional and",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec8",
+    "reviewed": true
+  },
+  {
+    "query": "Does the FDA require review or approval for medical device software changes made exclusively for cybersecurity enhancements?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec9",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. A summary describing the plan for providing validated software updates and",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec16",
+        "doc_id": "cybersecurity_2025",
+        "heading": "E. Reasonable Assurance of Cybersecurity of Cyber",
+        "pages": [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec9",
+    "reviewed": true
+  },
+  {
+    "query": "What information should be included in the submission regarding the plan for providing validated software updates and patches throughout the device's lifecycle?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec9",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. A summary describing the plan for providing validated software updates and",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec5",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Cybersecurity Functions",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec16",
+        "doc_id": "cybersecurity_2025",
+        "heading": "E. Reasonable Assurance of Cybersecurity of Cyber",
+        "pages": [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec9",
+    "reviewed": true
+  },
+  {
+    "query": "What controls are implemented to ensure the medical device software remains free of malware from its initial creation until it is no longer under the manufacturer's control?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec3",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. Definitions",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec5",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Cybersecurity Functions",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec5",
+        "doc_id": "cybersecurity_2025",
+        "heading": "VI. Cybersecurity Transparency",
+        "pages": [
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec10",
+    "reviewed": true
+  },
+  {
+    "query": "How does the manufacturer assure the integrity of the medical device software throughout its lifecycle, specifically from its point of origin to the point of transfer from the manufacturer?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec10",
+        "doc_id": "cybersecurity_2014",
+        "heading": "4. A summary describing controls that are in place to assure that the medical device",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec3",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. Definitions",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec10",
+    "reviewed": true
+  },
+  {
+    "query": "Does the device's instructions for use (IFU) specify recommended cybersecurity controls, such as anti-virus software or firewall usage, that are appropriate for its intended use environment?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec11",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Device instructions for use and product specifications related to recommended",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec16",
+        "doc_id": "cybersecurity_2025",
+        "heading": "E. Reasonable Assurance of Cybersecurity of Cyber",
+        "pages": [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec11",
+    "reviewed": true
+  },
+  {
+    "query": "Are the product specifications for the device inclusive of recommended cybersecurity controls, like anti-virus software or firewall configurations, tailored to its intended operational environment?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec11",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Device instructions for use and product specifications related to recommended",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec16",
+        "doc_id": "cybersecurity_2025",
+        "heading": "E. Reasonable Assurance of Cybersecurity of Cyber",
+        "pages": [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec11",
+    "reviewed": true
+  },
+  {
+    "query": "What type of standards are listed in this section?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec5",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Cybersecurity Functions",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec12",
+        "doc_id": "cybersecurity_2014",
+        "heading": "7. Recognized Standards",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec12",
+    "reviewed": true
+  },
+  {
+    "query": "Does this section contain binding or nonbinding recommendations?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec3",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. Definitions",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec1",
+        "doc_id": "cybersecurity_2025",
+        "heading": "II. Scope",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec2",
+        "doc_id": "cybersecurity_2025",
+        "heading": "III. Background",
+        "pages": [
+          7,
+          8,
+          9
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec12",
+    "reviewed": true
+  },
+  {
+    "query": "Which specific CLSI standard is referenced for IT security of in vitro diagnostic instruments and software systems?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec13",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. CLSI, AUTO11-A - IT Security of In Vitro Diagnostic Instruments and",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec5",
+        "doc_id": "cybersecurity_2025",
+        "heading": "VI. Cybersecurity Transparency",
+        "pages": [
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec13",
+    "reviewed": true
+  },
+  {
+    "query": "Is the CLSI AUTO11-A document referenced for IT security of in vitro diagnostic instruments and software systems an approved standard?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec13",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. CLSI, AUTO11-A - IT Security of In Vitro Diagnostic Instruments and",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec3",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. Definitions",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec5",
+        "doc_id": "cybersecurity_2025",
+        "heading": "VI. Cybersecurity Transparency",
+        "pages": [
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec13",
+    "reviewed": true
+  },
+  {
+    "query": "Which IEC standard provides guidance on the disclosure and communication of medical device security needs, risks, and controls within IT networks?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec5",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Cybersecurity Functions",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec14",
+        "doc_id": "cybersecurity_2014",
+        "heading": "2. IEC, TR 80001-2-2 Edition 1.0 2012-07 - Application of risk management for",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec16",
+        "doc_id": "cybersecurity_2025",
+        "heading": "E. Reasonable Assurance of Cybersecurity of Cyber",
+        "pages": [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec14",
+    "reviewed": true
+  },
+  {
+    "query": "What is the specific title and edition of the IEC TR 80001-2 series document that addresses risk management for IT networks incorporating medical devices, focusing on security communication?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec14",
+        "doc_id": "cybersecurity_2014",
+        "heading": "2. IEC, TR 80001-2-2 Edition 1.0 2012-07 - Application of risk management for",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec15",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. AAMI/ANSI/IEC, TIR 80001-2-2:2012,  - Application of risk management for",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec5",
+        "doc_id": "cybersecurity_2025",
+        "heading": "VI. Cybersecurity Transparency",
+        "pages": [
+          31,
+          32,
+          33,
+          34
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec3",
+        "doc_id": "cybersecurity_2025",
+        "heading": "IV. General Principles",
+        "pages": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec14",
+    "reviewed": true
+  },
+  {
+    "query": "Which AAMI/ANSI/IEC standard provides guidance on the disclosure and communication of medical device security needs, risks, and controls within IT networks?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec15",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. AAMI/ANSI/IEC, TIR 80001-2-2:2012,  - Application of risk management for",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec5",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Cybersecurity Functions",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec16",
+        "doc_id": "cybersecurity_2025",
+        "heading": "E. Reasonable Assurance of Cybersecurity of Cyber",
+        "pages": [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec15",
+    "reviewed": true
+  },
+  {
+    "query": "What specific part of TIR 80001-2-2:2012 focuses on guidance for disclosing and communicating medical device security information?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec15",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. AAMI/ANSI/IEC, TIR 80001-2-2:2012,  - Application of risk management for",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec3",
+        "doc_id": "cybersecurity_2025",
+        "heading": "IV. General Principles",
+        "pages": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec15",
+    "reviewed": true
+  },
+  {
+    "query": "Which IEC/TS 62443 standard specifically addresses terminology, concepts, and models for industrial communication network security?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec16",
+        "doc_id": "cybersecurity_2014",
+        "heading": "4. IEC, /TS 62443-1-1 Edition 1.0 2009-07 - Industrial communication networks -",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec18",
+        "doc_id": "cybersecurity_2014",
+        "heading": "6. IEC, /TR 62443-3-1 Edition 1.0 2009-07 - Industrial communication networks -",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec16",
+    "reviewed": true
+  },
+  {
+    "query": "What is the publication date and edition of the IEC/TS 62443 standard that defines terminology, concepts, and models for industrial communication networks?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec16",
+        "doc_id": "cybersecurity_2014",
+        "heading": "4. IEC, /TS 62443-1-1 Edition 1.0 2009-07 - Industrial communication networks -",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec18",
+        "doc_id": "cybersecurity_2014",
+        "heading": "6. IEC, /TR 62443-3-1 Edition 1.0 2009-07 - Industrial communication networks -",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec16",
+    "reviewed": true
+  },
+  {
+    "query": "Which specific IEC standard is recommended for establishing an industrial automation and control system security program?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec17",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. IEC, 62443-2-1 Edition 1.0 2010-11 - Industrial communication networks -",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec18",
+        "doc_id": "cybersecurity_2014",
+        "heading": "6. IEC, /TR 62443-3-1 Edition 1.0 2009-07 - Industrial communication networks -",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec5",
+        "doc_id": "cybersecurity_2025",
+        "heading": "VI. Cybersecurity Transparency",
+        "pages": [
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec17",
+    "reviewed": true
+  },
+  {
+    "query": "What is the publication year and edition of the IEC 62443-2-1 standard referenced for industrial communication network security programs?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec17",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. IEC, 62443-2-1 Edition 1.0 2010-11 - Industrial communication networks -",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec18",
+        "doc_id": "cybersecurity_2014",
+        "heading": "6. IEC, /TR 62443-3-1 Edition 1.0 2009-07 - Industrial communication networks -",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec2",
+        "doc_id": "cybersecurity_2025",
+        "heading": "III. Background",
+        "pages": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec17",
+    "reviewed": true
+  },
+  {
+    "query": "Where can I find an updated list of FDA recognized consensus standards related to cybersecurity?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec18",
+        "doc_id": "cybersecurity_2014",
+        "heading": "6. IEC, /TR 62443-3-1 Edition 1.0 2009-07 - Industrial communication networks -",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec12",
+        "doc_id": "cybersecurity_2014",
+        "heading": "7. Recognized Standards",
+        "pages": [
+          8,
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec16",
+        "doc_id": "cybersecurity_2025",
+        "heading": "E. Reasonable Assurance of Cybersecurity of Cyber",
+        "pages": [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec18",
+    "reviewed": true
+  },
+  {
+    "query": "What specific guidance document provides information on recognized consensus standards?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec18",
+        "doc_id": "cybersecurity_2014",
+        "heading": "6. IEC, /TR 62443-3-1 Edition 1.0 2009-07 - Industrial communication networks -",
+        "pages": [
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec6",
+        "doc_id": "cybersecurity_2025",
+        "heading": "VII. Cyber Devices",
+        "pages": [
+          34,
+          35,
+          36
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2014_sec18",
+    "reviewed": true
+  },
+  {
+    "query": "For which premarket submission types does this guidance recommend submitting cybersecurity information to CDRH or CBER?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec2",
+        "doc_id": "cybersecurity_2014",
+        "heading": "2. Scope",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec6",
+        "doc_id": "cybersecurity_2025",
+        "heading": "VII. Cyber Devices",
+        "pages": [
+          34,
+          35,
+          36
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec1",
+        "doc_id": "cybersecurity_2025",
+        "heading": "II. Scope",
+        "pages": [
+          6,
+          7
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2025_sec1",
+    "reviewed": true
+  },
+  {
+    "query": "Does this guidance apply to 510(k)-exempt devices or only those requiring a premarket submission?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec3",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. Definitions",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec1",
+        "doc_id": "cybersecurity_2025",
+        "heading": "II. Scope",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec3",
+        "doc_id": "cybersecurity_2025",
+        "heading": "IV. General Principles",
+        "pages": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2025_sec1",
+    "reviewed": true
+  },
+  {
+    "query": "What entities share responsibility for medical device cybersecurity according to the FDA?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec4",
+        "doc_id": "cybersecurity_2014",
+        "heading": "4. General Principles",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec3",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. Definitions",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2025_sec2",
+    "reviewed": true
+  },
+  {
+    "query": "What specific cybersecurity events or vulnerabilities are cited by the FDA to highlight the importance of medical device cybersecurity?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec4",
+        "doc_id": "cybersecurity_2014",
+        "heading": "4. General Principles",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec2",
+        "doc_id": "cybersecurity_2025",
+        "heading": "III. Background",
+        "pages": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec5",
+        "doc_id": "cybersecurity_2025",
+        "heading": "VI. Cybersecurity Transparency",
+        "pages": [
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2025_sec2",
+    "reviewed": true
+  },
+  {
+    "query": "How does the FDA view the relationship between device cybersecurity and existing Quality System Regulation (21 CFR Part 820) requirements?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec5",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Cybersecurity Functions",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec6",
+        "doc_id": "cybersecurity_2014",
+        "heading": "6. Cybersecurity Documentation",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec16",
+        "doc_id": "cybersecurity_2025",
+        "heading": "E. Reasonable Assurance of Cybersecurity of Cyber",
+        "pages": [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2025_sec3",
+    "reviewed": true
+  },
+  {
+    "query": "What specific Quality System Regulation documentation outputs can be used in a premarket submission to demonstrate a reasonable assurance of safety and effectiveness for devices with cybersecurity risks?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec5",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Cybersecurity Functions",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec3",
+        "doc_id": "cybersecurity_2025",
+        "heading": "IV. General Principles",
+        "pages": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2025_sec3",
+    "reviewed": true
+  },
+  {
+    "query": "What is the primary goal of using a Secure Product Development Framework (SPDF) according to the FDA?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec2",
+        "doc_id": "cybersecurity_2014",
+        "heading": "2. Scope",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec5",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Cybersecurity Functions",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec16",
+        "doc_id": "cybersecurity_2025",
+        "heading": "E. Reasonable Assurance of Cybersecurity of Cyber",
+        "pages": [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2025_sec4",
+    "reviewed": true
+  },
+  {
+    "query": "What are some examples of existing frameworks, beyond the FDA's specific recommendations, that manufacturers can use for secure product development and maintenance that align with the QS regulation and FDA's SPDF recommendations?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec5",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Cybersecurity Functions",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2025_sec4",
+    "reviewed": true
+  },
+  {
+    "query": "How can manufacturers convey cybersecurity transparency for medical devices?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec3",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. Definitions",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec3",
+        "doc_id": "cybersecurity_2025",
+        "heading": "IV. General Principles",
+        "pages": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec5",
+        "doc_id": "cybersecurity_2025",
+        "heading": "VI. Cybersecurity Transparency",
+        "pages": [
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2025_sec5",
+    "reviewed": true
+  },
+  {
+    "query": "What are the FDA's labeling recommendations for devices with cybersecurity risks?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec2",
+        "doc_id": "cybersecurity_2014",
+        "heading": "2. Scope",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec3",
+        "doc_id": "cybersecurity_2025",
+        "heading": "IV. General Principles",
+        "pages": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2025_sec5",
+    "reviewed": true
+  },
+  {
+    "query": "Which premarket application pathways trigger the cybersecurity requirements under Section 524B of the FD&C Act for cyber devices?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec2",
+        "doc_id": "cybersecurity_2014",
+        "heading": "2. Scope",
+        "pages": [
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec6",
+        "doc_id": "cybersecurity_2025",
+        "heading": "VII. Cyber Devices",
+        "pages": [
+          34,
+          35,
+          36
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec7",
+        "doc_id": "cybersecurity_2025",
+        "heading": "A. Who is Required to Comply with Section 524B of the",
+        "pages": [
+          35
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2025_sec6",
+    "reviewed": true
+  },
+  {
+    "query": "What are the three criteria that define a 'cyber device' according to Section 524B(c) of the FD&C Act?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec4",
+        "doc_id": "cybersecurity_2014",
+        "heading": "4. General Principles",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec3",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. Definitions",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec6",
+        "doc_id": "cybersecurity_2025",
+        "heading": "VII. Cyber Devices",
+        "pages": [
+          34,
+          35,
+          36
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec8",
+        "doc_id": "cybersecurity_2025",
+        "heading": "B. Devices Subject to Section 524B of the FD&C Act",
+        "pages": [
+          35,
+          36
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2025_sec6",
+    "reviewed": true
+  },
+  {
+    "query": "What specific elements should a manufacturer's plan for monitoring, identifying, and addressing postmarket cybersecurity vulnerabilities include, as per Section 524B(b)(1) of the FD&C Act?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec4",
+        "doc_id": "cybersecurity_2014",
+        "heading": "4. General Principles",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec5",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Cybersecurity Functions",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2025_sec10",
+    "reviewed": true
+  },
+  {
+    "query": "How does the FDA define 'coordinated vulnerability disclosure' (CVD) in the context of Section 524B(b)(1) and what procedures are expected from manufacturers regarding it?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec3",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. Definitions",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec4",
+        "doc_id": "cybersecurity_2014",
+        "heading": "4. General Principles",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2025_sec10",
+    "reviewed": true
+  },
+  {
+    "query": "Does Section 524B(b)(3) of the FD&C Act require an SBOM to include commercial, open-source, and off-the-shelf software components?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec5",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Cybersecurity Functions",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec12",
+        "doc_id": "cybersecurity_2025",
+        "heading": "3. Software Bill of Materials (SBOM) (Section 524B(b)(3))",
+        "pages": [
+          39
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2025_sec12",
+    "reviewed": true
+  },
+  {
+    "query": "Do the SBOM requirements under Section 524B of the FD&C Act apply to a manufacturer submitting a premarket submission for a modification to a cyber device, specifically under pathways like 510(k), PMA, or De Novo?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec3",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. Definitions",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec6",
+        "doc_id": "cybersecurity_2025",
+        "heading": "VII. Cyber Devices",
+        "pages": [
+          34,
+          35,
+          36
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2025_sec12",
+    "reviewed": true
+  },
+  {
+    "query": "What types of changes to a medical device's cybersecurity features might necessitate a premarket submission to the FDA?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec5",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Cybersecurity Functions",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2025_sec14",
+    "reviewed": true
+  },
+  {
+    "query": "Where can I find information regarding the specific documentation required for premarket submissions when making changes to authentication algorithms, new connectivity features, or software update processes?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec3",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. Definitions",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec4",
+        "doc_id": "cybersecurity_2025",
+        "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2025_sec14",
+    "reviewed": true
+  },
+  {
+    "query": "For changes to a cyber device that are unlikely to impact cybersecurity (e.g., material changes, sterilization method changes, or algorithm changes without architecture/software structure/connectivity changes), what specific information does FDA recommend providing to meet premarket submission requirements under section 524B of the FD&C Act?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec1",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Introduction",
+        "pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec5",
+        "doc_id": "cybersecurity_2014",
+        "heading": "5. Cybersecurity Functions",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec16",
+        "doc_id": "cybersecurity_2025",
+        "heading": "E. Reasonable Assurance of Cybersecurity of Cyber",
+        "pages": [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2025_sec15",
+    "reviewed": true
+  },
+  {
+    "query": "When a manufacturer has previously provided a cybersecurity plan as described in Section VII.C.1 for a cyber device, what should they provide in a subsequent premarket submission for changes unlikely to impact cybersecurity, regarding that plan?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec3",
+        "doc_id": "cybersecurity_2014",
+        "heading": "3. Definitions",
+        "pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2014_sec4",
+        "doc_id": "cybersecurity_2014",
+        "heading": "4. General Principles",
+        "pages": [
+          5,
+          6
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec15",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Changes Unlikely to Impact Cybersecurity",
+        "pages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      },
+      {
+        "region_id": "cybersecurity_2025_sec16",
+        "doc_id": "cybersecurity_2025",
+        "heading": "E. Reasonable Assurance of Cybersecurity of Cyber",
+        "pages": [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ]
+      }
+    ],
+    "source": "region_generated",
+    "source_region": "cybersecurity_2025_sec15",
+    "reviewed": true
+  },
+  {
+    "query": "What should be included in the hazard analysis for cybersecurity?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec7",
+        "doc_id": "cybersecurity_2014",
+        "heading": "1. Hazard analysis, mitigations, and design considerations pertaining to intentional and",
+        "pages": [
+          8
+        ]
+      }
+    ],
+    "source": "manual_review",
+    "notes": "Added during 2025-01-10 review",
+    "reviewed": true
+  },
+  {
+    "query": "What is the purpose of the cybersecurity traceability matrix?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2014_sec8",
+        "doc_id": "cybersecurity_2014",
+        "heading": "2. A traceability matrix that links your actual cybersecurity controls to the",
+        "pages": [
+          8
+        ]
+      }
+    ],
+    "source": "manual_review",
+    "notes": "Added during 2025-01-10 review",
+    "reviewed": true
+  },
+  {
+    "query": "How can manufacturers convey cybersecurity transparency to users?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2025_sec5",
+        "doc_id": "cybersecurity_2025",
+        "heading": "VI. Cybersecurity Transparency",
+        "pages": [
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    ],
+    "source": "manual_review",
+    "notes": "Added during 2025-01-10 review",
+    "reviewed": true
+  },
+  {
+    "query": "What are the requirements for monitoring and identifying cybersecurity vulnerabilities post-market?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2025_sec10",
+        "doc_id": "cybersecurity_2025",
+        "heading": "1. Plans and Procedures (Section 524B(b)(1))",
+        "pages": [
+          36,
+          37,
+          38
+        ]
+      }
+    ],
+    "source": "manual_review",
+    "notes": "Added during 2025-01-10 review",
+    "reviewed": true
+  },
+  {
+    "query": "What are the requirements for designing and developing processes to assure cybersecurity?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2025_sec11",
+        "doc_id": "cybersecurity_2025",
+        "heading": "2. Design, Develop, and Maintain Processes and",
+        "pages": [
+          38,
+          39
+        ]
+      }
+    ],
+    "source": "manual_review",
+    "notes": "Added during 2025-01-10 review",
+    "reviewed": true
+  },
+  {
+    "query": "What types of changes to a device might require a new premarket submission due to cybersecurity impact?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2025_sec14",
+        "doc_id": "cybersecurity_2025",
+        "heading": "1. Changes That May Impact Cybersecurity",
+        "pages": [
+          39
+        ]
+      }
+    ],
+    "source": "manual_review",
+    "notes": "Added during 2025-01-10 review",
+    "reviewed": true
+  },
+  {
+    "query": "How does the guidance apply to legacy devices?",
+    "relevant_regions": [
+      {
+        "region_id": "cybersecurity_2025_sec1",
+        "doc_id": "cybersecurity_2025",
+        "heading": "II. Scope",
+        "pages": [
+          6,
+          7
+        ]
+      }
+    ],
+    "source": "manual_review",
+    "notes": "Added during 2025-01-10 review",
+    "reviewed": true
+  }
+]

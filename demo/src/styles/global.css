@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Extend Tailwind with custom fonts (loaded via link tags in HTML) */
+@theme {
+  --font-serif: 'Instrument Serif', serif;
+  --font-sans: 'Geist', system-ui, sans-serif;
+}

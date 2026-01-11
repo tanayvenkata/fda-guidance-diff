@@ -1,0 +1,314 @@
+[
+  {
+    "doc_id": "cybersecurity_2014",
+    "region_id": "cybersecurity_2014_sec1",
+    "section_hierarchy": [
+      "1. Introduction"
+    ],
+    "pages": [
+      3,
+      4
+    ],
+    "char_range": [
+      2703,
+      4216
+    ],
+    "heading_text": "1. Introduction",
+    "level": 1,
+    "text_preview": "1. Introduction   The need for effective cybersecurity to assure medical device functionality and safety has  become more important with the increasing use of wireless, Internet- and network- connecte"
+  },
+  {
+    "doc_id": "cybersecurity_2014",
+    "region_id": "cybersecurity_2014_sec2",
+    "section_hierarchy": [
+      "2. Scope"
+    ],
+    "pages": [
+      4
+    ],
+    "char_range": [
+      4216,
+      5045
+    ],
+    "heading_text": "2. Scope",
+    "level": 1,
+    "text_preview": "2. Scope  This guidance provides recommendations to consider and information to include in  FDA medical device premarket submissions for effective cybersecurity management.  Effective cybersecurity ma"
+  },
+  {
+    "doc_id": "cybersecurity_2014",
+    "region_id": "cybersecurity_2014_sec3",
+    "section_hierarchy": [
+      "3. Definitions"
+    ],
+    "pages": [
+      4,
+      5
+    ],
+    "char_range": [
+      5045,
+      7710
+    ],
+    "heading_text": "3. Definitions",
+    "level": 1,
+    "text_preview": "3. Definitions   Asset2 - is anything that has value to an individual or an organization.  Authentication - is the act of verifying the identity of a user, process, or device as a  prerequisite to all"
+  },
+  {
+    "doc_id": "cybersecurity_2014",
+    "region_id": "cybersecurity_2014_sec4",
+    "section_hierarchy": [
+      "4. General Principles"
+    ],
+    "pages": [
+      5,
+      6
+    ],
+    "char_range": [
+      7710,
+      9478
+    ],
+    "heading_text": "4. General Principles",
+    "level": 1,
+    "text_preview": "4. General Principles   Manufacturers should develop a set of cybersecurity controls to assure medical device  cybersecurity and maintain medical device functionality and safety.    FDA recognizes tha"
+  },
+  {
+    "doc_id": "cybersecurity_2014",
+    "region_id": "cybersecurity_2014_sec5",
+    "section_hierarchy": [
+      "5. Cybersecurity Functions"
+    ],
+    "pages": [
+      6,
+      7,
+      8
+    ],
+    "char_range": [
+      9478,
+      13840
+    ],
+    "heading_text": "5. Cybersecurity Functions",
+    "level": 1,
+    "text_preview": "5. Cybersecurity Functions   The Agency recommends that medical device manufacturers consider the following  cybersecurity framework core functions to guide their cybersecurity activities: Identify,  "
+  },
+  {
+    "doc_id": "cybersecurity_2014",
+    "region_id": "cybersecurity_2014_sec6",
+    "section_hierarchy": [
+      "6. Cybersecurity Documentation"
+    ],
+    "pages": [
+      8
+    ],
+    "char_range": [
+      13840,
+      14320
+    ],
+    "heading_text": "6. Cybersecurity Documentation",
+    "level": 1,
+    "text_preview": "6. Cybersecurity Documentation    The type of documentation the Agency recommends you submit in your premarket  submission is summarized in this section.  These recommendations are predicated on  your"
+  },
+  {
+    "doc_id": "cybersecurity_2014",
+    "region_id": "cybersecurity_2014_sec7",
+    "section_hierarchy": [
+      "1. Hazard analysis, mitigations, and design considerations pertaining to intentional and"
+    ],
+    "pages": [
+      8
+    ],
+    "char_range": [
+      14320,
+      14691
+    ],
+    "heading_text": "1. Hazard analysis, mitigations, and design considerations pertaining to intentional and",
+    "level": 1,
+    "text_preview": "1. Hazard analysis, mitigations, and design considerations pertaining to intentional and  unintentional cybersecurity risks associated with your device, including:  \u00b7 A specific list of all cybersecur"
+  },
+  {
+    "doc_id": "cybersecurity_2014",
+    "region_id": "cybersecurity_2014_sec8",
+    "section_hierarchy": [
+      "2. A traceability matrix that links your actual cybersecurity controls to the"
+    ],
+    "pages": [
+      8
+    ],
+    "char_range": [
+      14691,
+      14813
+    ],
+    "heading_text": "2. A traceability matrix that links your actual cybersecurity controls to the",
+    "level": 1,
+    "text_preview": "2. A traceability matrix that links your actual cybersecurity controls to the  cybersecurity risks that were considered;  "
+  },
+  {
+    "doc_id": "cybersecurity_2014",
+    "region_id": "cybersecurity_2014_sec9",
+    "section_hierarchy": [
+      "3. A summary describing the plan for providing validated software updates and"
+    ],
+    "pages": [
+      8
+    ],
+    "char_range": [
+      14813,
+      15140
+    ],
+    "heading_text": "3. A summary describing the plan for providing validated software updates and",
+    "level": 1,
+    "text_preview": "3. A summary describing the plan for providing validated software updates and  patches as needed throughout the lifecycle of the medical device to continue to  assure its safety and effectiveness.  Th"
+  },
+  {
+    "doc_id": "cybersecurity_2014",
+    "region_id": "cybersecurity_2014_sec10",
+    "section_hierarchy": [
+      "4. A summary describing controls that are in place to assure that the medical device"
+    ],
+    "pages": [
+      8
+    ],
+    "char_range": [
+      15140,
+      15398
+    ],
+    "heading_text": "4. A summary describing controls that are in place to assure that the medical device",
+    "level": 1,
+    "text_preview": "4. A summary describing controls that are in place to assure that the medical device  software will maintain its integrity (e.g. remain free of malware) from the point of  origin to the point at which"
+  },
+  {
+    "doc_id": "cybersecurity_2014",
+    "region_id": "cybersecurity_2014_sec11",
+    "section_hierarchy": [
+      "5. Device instructions for use and product specifications related to recommended"
+    ],
+    "pages": [
+      8
+    ],
+    "char_range": [
+      15398,
+      15595
+    ],
+    "heading_text": "5. Device instructions for use and product specifications related to recommended",
+    "level": 1,
+    "text_preview": "5. Device instructions for use and product specifications related to recommended  cybersecurity controls appropriate for the intended use environment (e.g. anti-virus  software, use of firewall).  "
+  },
+  {
+    "doc_id": "cybersecurity_2014",
+    "region_id": "cybersecurity_2014_sec12",
+    "section_hierarchy": [
+      "7. Recognized Standards"
+    ],
+    "pages": [
+      8,
+      9
+    ],
+    "char_range": [
+      15595,
+      15795
+    ],
+    "heading_text": "7. Recognized Standards",
+    "level": 1,
+    "text_preview": "7. Recognized Standards  The following is a list of FDA recognized consensus standards dealing with Information  Technology (IT) and medical device security.  Contains Nonbinding Recommendations    7 "
+  },
+  {
+    "doc_id": "cybersecurity_2014",
+    "region_id": "cybersecurity_2014_sec13",
+    "section_hierarchy": [
+      "1. CLSI, AUTO11-A - IT Security of In Vitro Diagnostic Instruments and"
+    ],
+    "pages": [
+      9
+    ],
+    "char_range": [
+      15795,
+      15908
+    ],
+    "heading_text": "1. CLSI, AUTO11-A - IT Security of In Vitro Diagnostic Instruments and",
+    "level": 1,
+    "text_preview": "1. CLSI, AUTO11-A - IT Security of In Vitro Diagnostic Instruments and  Software Systems; Approved Standard.     "
+  },
+  {
+    "doc_id": "cybersecurity_2014",
+    "region_id": "cybersecurity_2014_sec14",
+    "section_hierarchy": [
+      "2. IEC, TR 80001-2-2 Edition 1.0 2012-07 - Application of risk management for"
+    ],
+    "pages": [
+      9
+    ],
+    "char_range": [
+      15908,
+      16144
+    ],
+    "heading_text": "2. IEC, TR 80001-2-2 Edition 1.0 2012-07 - Application of risk management for",
+    "level": 1,
+    "text_preview": "2. IEC, TR 80001-2-2 Edition 1.0 2012-07 - Application of risk management for  IT Networks incorporating medical devices - Part 2-2: Guidance for the  disclosure and communication of medical device se"
+  },
+  {
+    "doc_id": "cybersecurity_2014",
+    "region_id": "cybersecurity_2014_sec15",
+    "section_hierarchy": [
+      "3. AAMI/ANSI/IEC, TIR 80001-2-2:2012,  - Application of risk management for"
+    ],
+    "pages": [
+      9
+    ],
+    "char_range": [
+      16144,
+      16378
+    ],
+    "heading_text": "3. AAMI/ANSI/IEC, TIR 80001-2-2:2012,  - Application of risk management for",
+    "level": 1,
+    "text_preview": "3. AAMI/ANSI/IEC, TIR 80001-2-2:2012,  - Application of risk management for  IT Networks incorporating medical devices - Part 2-2: Guidance for the  disclosure and communication of medical device secu"
+  },
+  {
+    "doc_id": "cybersecurity_2014",
+    "region_id": "cybersecurity_2014_sec16",
+    "section_hierarchy": [
+      "4. IEC, /TS 62443-1-1 Edition 1.0 2009-07 - Industrial communication networks -"
+    ],
+    "pages": [
+      9
+    ],
+    "char_range": [
+      16378,
+      16534
+    ],
+    "heading_text": "4. IEC, /TS 62443-1-1 Edition 1.0 2009-07 - Industrial communication networks -",
+    "level": 1,
+    "text_preview": "4. IEC, /TS 62443-1-1 Edition 1.0 2009-07 - Industrial communication networks -  Network and system security - Part 1-1: Terminology, concepts and models.  "
+  },
+  {
+    "doc_id": "cybersecurity_2014",
+    "region_id": "cybersecurity_2014_sec17",
+    "section_hierarchy": [
+      "5. IEC, 62443-2-1 Edition 1.0 2010-11 - Industrial communication networks -"
+    ],
+    "pages": [
+      9
+    ],
+    "char_range": [
+      16534,
+      16727
+    ],
+    "heading_text": "5. IEC, 62443-2-1 Edition 1.0 2010-11 - Industrial communication networks -",
+    "level": 1,
+    "text_preview": "5. IEC, 62443-2-1 Edition 1.0 2010-11 - Industrial communication networks -  Network and system security - Part 2-1: Establishing an industrial automation  and control system security program  "
+  },
+  {
+    "doc_id": "cybersecurity_2014",
+    "region_id": "cybersecurity_2014_sec18",
+    "section_hierarchy": [
+      "6. IEC, /TR 62443-3-1 Edition 1.0 2009-07 - Industrial communication networks -"
+    ],
+    "pages": [
+      9
+    ],
+    "char_range": [
+      16727,
+      17544
+    ],
+    "heading_text": "6. IEC, /TR 62443-3-1 Edition 1.0 2009-07 - Industrial communication networks -",
+    "level": 1,
+    "text_preview": "6. IEC, /TR 62443-3-1 Edition 1.0 2009-07 - Industrial communication networks -  Network and system security - Part 3-1: Security technologies for industrial  automation and control systems.  For an u"
+  }
+]

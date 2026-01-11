@@ -1,0 +1,490 @@
+[
+  {
+    "question": "What are the key sections outlined in the document regarding cybersecurity, starting with 'A Secure Product Development Framework (SPDF)'?",
+    "chunk_id": "cybersecurity_2025_parent_0"
+  },
+  {
+    "question": "Which specific cybersecurity risk management topics are detailed under Section V.A, such as 'Threat Modeling' and 'Cybersecurity Risk Assessment'?",
+    "chunk_id": "cybersecurity_2025_parent_0"
+  },
+  {
+    "question": "What is listed as the sixth item under 'TPLC Security Risk Management' in the document's outline?",
+    "chunk_id": "cybersecurity_2025_parent_0"
+  },
+  {
+    "question": "What specific cybersecurity recommendations are listed in Appendix 1 of this document?",
+    "chunk_id": "cybersecurity_2025_parent_1"
+  },
+  {
+    "question": "Which section addresses the Software Bill of Materials (SBOM) and what is its corresponding section number?",
+    "chunk_id": "cybersecurity_2025_parent_1"
+  },
+  {
+    "question": "What are the two main categories of changes discussed under 'Modifications' in relation to cybersecurity?",
+    "chunk_id": "cybersecurity_2025_parent_1"
+  },
+  {
+    "question": "What is the section title for this portion of the FDA cybersecurity guidance document?",
+    "chunk_id": "cybersecurity_2025_parent_2"
+  },
+  {
+    "question": "Which specific section of the cybersecurity guidance does this particular chunk belong to?",
+    "chunk_id": "cybersecurity_2025_parent_2"
+  },
+  {
+    "question": "Where in the document is the 'Introduction' located for this FDA cybersecurity guidance?",
+    "chunk_id": "cybersecurity_2025_parent_2"
+  },
+  {
+    "question": "What are some of the reasons contributing to the increased importance of robust cybersecurity controls for medical devices?",
+    "chunk_id": "cybersecurity_2025_child_3"
+  },
+  {
+    "question": "What are the potential consequences of cyber incidents on medical devices and patient care?",
+    "chunk_id": "cybersecurity_2025_child_3"
+  },
+  {
+    "question": "How does increased connectivity impact the cybersecurity considerations for individual medical devices and larger medical device systems?",
+    "chunk_id": "cybersecurity_2025_child_3"
+  },
+  {
+    "question": "What types of premarket submissions does this FDA cybersecurity guidance apply to when submitted to CDRH or CBER?",
+    "chunk_id": "cybersecurity_2025_parent_4"
+  },
+  {
+    "question": "Does the FDA's cybersecurity guidance apply to devices that are not network-enabled or lack connected capabilities?",
+    "chunk_id": "cybersecurity_2025_parent_4"
+  },
+  {
+    "question": "Which specific types of devices, as defined by the FD&C Act, are covered by this cybersecurity guidance, including those that do not require a premarket submission?",
+    "chunk_id": "cybersecurity_2025_parent_4"
+  },
+  {
+    "question": "What specific events or vulnerabilities have highlighted the importance of cybersecurity to patient safety, as mentioned in this guidance?",
+    "chunk_id": "cybersecurity_2025_parent_5"
+  },
+  {
+    "question": "When did the FDA issue its final cybersecurity guidance addressing premarket expectations and the complementary postmarket guidance?",
+    "chunk_id": "cybersecurity_2025_parent_5"
+  },
+  {
+    "question": "What entities are included in the shared responsibility for medical device cybersecurity according to the FDA?",
+    "chunk_id": "cybersecurity_2025_parent_5"
+  },
+  {
+    "question": "What is the purpose of the 'General Principles' section in this FDA guidance document?",
+    "chunk_id": "cybersecurity_2025_parent_6"
+  },
+  {
+    "question": "Which aspects of a medical device are covered by the cybersecurity recommendations in this guidance?",
+    "chunk_id": "cybersecurity_2025_parent_6"
+  },
+  {
+    "question": "What is the expected impact on device safety and effectiveness if the principles in this guidance are followed?",
+    "chunk_id": "cybersecurity_2025_parent_6"
+  },
+  {
+    "question": "What FDA regulation outlines the quality system requirements device manufacturers must follow?",
+    "chunk_id": "cybersecurity_2025_child_7"
+  },
+  {
+    "question": "When are Quality System (QS) requirements relevant for devices, according to this guidance?",
+    "chunk_id": "cybersecurity_2025_child_7"
+  },
+  {
+    "question": "How can documentation outputs related to ongoing QS regulation requirements be used in the premarket context for devices with cybersecurity risks?",
+    "chunk_id": "cybersecurity_2025_child_7"
+  },
+  {
+    "question": "What is an SPDF and what aspects of a product's lifecycle does it encompass?",
+    "chunk_id": "cybersecurity_2025_parent_8"
+  },
+  {
+    "question": "How can using an SPDF prevent the need for re-engineering a medical device?",
+    "chunk_id": "cybersecurity_2025_parent_8"
+  },
+  {
+    "question": "Does the FDA encourage the use of an SPDF, and why?",
+    "chunk_id": "cybersecurity_2025_parent_8"
+  },
+  {
+    "question": "What are the specific security objectives the FDA assesses when reviewing premarket submissions for device cybersecurity?",
+    "chunk_id": "cybersecurity_2025_child_9"
+  },
+  {
+    "question": "What factors does the FDA consider when determining the extent to which security requirements are needed to meet the stated security objectives in premarket submissions?",
+    "chunk_id": "cybersecurity_2025_child_9"
+  },
+  {
+    "question": "Does the FDA's guidance on security objectives for medical devices apply to those containing artificial intelligence or cloud-based services?",
+    "chunk_id": "cybersecurity_2025_child_9"
+  },
+  {
+    "question": "Why is transparency regarding cybersecurity information important for medical devices?",
+    "chunk_id": "cybersecurity_2025_child_10"
+  },
+  {
+    "question": "What are some examples of how a lack of transparency in cybersecurity information can impact medical device safety and effectiveness?",
+    "chunk_id": "cybersecurity_2025_child_10"
+  },
+  {
+    "question": "What type of information should device users have access to regarding a medical device's cybersecurity?",
+    "chunk_id": "cybersecurity_2025_child_10"
+  },
+  {
+    "question": "What documentation related to cybersecurity design should manufacturers submit to the FDA for premarket approval?",
+    "chunk_id": "cybersecurity_2025_child_11"
+  },
+  {
+    "question": "How does the cybersecurity risk of a medical device influence the required security architecture and controls?",
+    "chunk_id": "cybersecurity_2025_child_11"
+  },
+  {
+    "question": "When considering cybersecurity risks for a medical device, what larger systems should manufacturers take into account?",
+    "chunk_id": "cybersecurity_2025_child_11"
+  },
+  {
+    "question": "What is the title of Section V in the FDA cybersecurity guidance document?",
+    "chunk_id": "cybersecurity_2025_parent_12"
+  },
+  {
+    "question": "Which section of the document discusses using an SPDF to manage cybersecurity risks?",
+    "chunk_id": "cybersecurity_2025_parent_12"
+  },
+  {
+    "question": "What is the primary goal of using a Secure Product Development Framework (SPDF) according to FDA guidance?",
+    "chunk_id": "cybersecurity_2025_child_13"
+  },
+  {
+    "question": "Does FDA guidance allow alternative approaches and documentation for managing cybersecurity risks, as long as they meet premarket submission requirements?",
+    "chunk_id": "cybersecurity_2025_child_13"
+  },
+  {
+    "question": "Why is addressing cybersecurity risks associated with device connectivity important in medical device design?",
+    "chunk_id": "cybersecurity_2025_child_13"
+  },
+  {
+    "question": "Why is security risk management critical in the context of cybersecurity for medical devices?",
+    "chunk_id": "cybersecurity_2025_child_14"
+  },
+  {
+    "question": "What is the scope of a manufacturer's quality system processes for managing device risks?",
+    "chunk_id": "cybersecurity_2025_child_14"
+  },
+  {
+    "question": "Where should security risk management be integrated within a manufacturer's operations?",
+    "chunk_id": "cybersecurity_2025_child_14"
+  },
+  {
+    "question": "What is the FDA's recommended approach to threat modeling in relation to security risk management for medical devices?",
+    "chunk_id": "cybersecurity_2025_parent_15"
+  },
+  {
+    "question": "What does threat modeling entail according to the FDA's guidance?",
+    "chunk_id": "cybersecurity_2025_parent_15"
+  },
+  {
+    "question": "When does the FDA recommend performing threat modeling during the medical device design process?",
+    "chunk_id": "cybersecurity_2025_parent_15"
+  },
+  {
+    "question": "Why is a probabilistic approach not used for cybersecurity risk assessments?",
+    "chunk_id": "cybersecurity_2025_parent_16"
+  },
+  {
+    "question": "What is the primary focus of security risk assessment processes?",
+    "chunk_id": "cybersecurity_2025_parent_16"
+  },
+  {
+    "question": "Where can additional discussion on exploitability assessments for security risk assessments be found?",
+    "chunk_id": "cybersecurity_2025_parent_16"
+  },
+  {
+    "question": "What types of interfaces might a medical device system with interoperable functionality have that introduce cybersecurity considerations?",
+    "chunk_id": "cybersecurity_2025_parent_17"
+  },
+  {
+    "question": "According to FDA guidance, what is the definition of an interoperable medical device?",
+    "chunk_id": "cybersecurity_2025_parent_17"
+  },
+  {
+    "question": "How do cybersecurity controls relate to the safe and effective exchange and use of information in interoperable medical devices?",
+    "chunk_id": "cybersecurity_2025_parent_17"
+  },
+  {
+    "question": "What documentation is required to demonstrate compliance with QS regulation and that third-party components meet device specifications?",
+    "chunk_id": "cybersecurity_2025_parent_18"
+  },
+  {
+    "question": "Which FDA regulations require manufacturers to put processes and controls in place to ensure suppliers conform to requirements for third-party software components?",
+    "chunk_id": "cybersecurity_2025_parent_18"
+  },
+  {
+    "question": "What considerations should be included in risk management processes when incorporating third-party software components into medical devices?",
+    "chunk_id": "cybersecurity_2025_parent_18"
+  },
+  {
+    "question": "What guidance does the FDA provide for device manufacturers regarding the assessment of security anomalies present at the time of submission?",
+    "chunk_id": "cybersecurity_2025_parent_19"
+  },
+  {
+    "question": "When assessing the potential security impacts of anomalies, what specific categories should be considered according to this FDA guidance?",
+    "chunk_id": "cybersecurity_2025_parent_19"
+  },
+  {
+    "question": "How should device manufacturers evaluate anomalies discovered during development or testing that may have security implications?",
+    "chunk_id": "cybersecurity_2025_parent_19"
+  },
+  {
+    "question": "What documentation should manufacturers update as new information like threats or vulnerabilities becomes available, especially when using a Secure Product Development Framework (SPDF)?",
+    "chunk_id": "cybersecurity_2025_parent_20"
+  },
+  {
+    "question": "What considerations should risk management documentation include for fielded devices, particularly regarding different software configurations?",
+    "chunk_id": "cybersecurity_2025_parent_20"
+  },
+  {
+    "question": "How can cybersecurity risk management documentation, when maintained throughout the device lifecycle, assist in identifying vulnerability impacts and supporting corrective actions?",
+    "chunk_id": "cybersecurity_2025_parent_20"
+  },
+  {
+    "question": "What specifically does a security architecture definition process include?",
+    "chunk_id": "cybersecurity_2025_child_21"
+  },
+  {
+    "question": "How does a security architecture contribute to demonstrating the safety and effectiveness of a medical device system?",
+    "chunk_id": "cybersecurity_2025_child_21"
+  },
+  {
+    "question": "What types of risks might be introduced by medical device reliance on external systems, according to the FDA?",
+    "chunk_id": "cybersecurity_2025_child_21"
+  },
+  {
+    "question": "What is the FDA's recommendation regarding the integration of cybersecurity into medical device design processes?",
+    "chunk_id": "cybersecurity_2025_parent_22"
+  },
+  {
+    "question": "How do FDA regulations 21 CFR 820.30(c) and 21 CFR 820.30(d) relate to a manufacturer's design processes for medical devices concerning cybersecurity?",
+    "chunk_id": "cybersecurity_2025_parent_22"
+  },
+  {
+    "question": "What should a manufacturer's procedures for design requirements and acceptance criteria for security features include according to FDA recommendations?",
+    "chunk_id": "cybersecurity_2025_parent_22"
+  },
+  {
+    "question": "What is the FDA's recommendation regarding security architecture view documentation for medical device manufacturers?",
+    "chunk_id": "cybersecurity_2025_parent_23"
+  },
+  {
+    "question": "How can security architecture views contribute to demonstrating safety and effectiveness in premarket submissions?",
+    "chunk_id": "cybersecurity_2025_parent_23"
+  },
+  {
+    "question": "What determines the number and extent of architecture views to be included in a premarket submission?",
+    "chunk_id": "cybersecurity_2025_parent_23"
+  },
+  {
+    "question": "What specific FDA regulations require manufacturers to establish and maintain procedures for verifying and validating device design, including cybersecurity considerations?",
+    "chunk_id": "cybersecurity_2025_child_24"
+  },
+  {
+    "question": "Why is cybersecurity testing considered distinct from standard software verification and validation activities in the context of medical device development?",
+    "chunk_id": "cybersecurity_2025_child_24"
+  },
+  {
+    "question": "What documentation related to security testing should be included in a premarket submission to the FDA?",
+    "chunk_id": "cybersecurity_2025_child_24"
+  },
+  {
+    "question": "What is the purpose of cybersecurity transparency according to the FDA guidance?",
+    "chunk_id": "cybersecurity_2025_parent_25"
+  },
+  {
+    "question": "How can cybersecurity transparency be conveyed for medical devices?",
+    "chunk_id": "cybersecurity_2025_parent_25"
+  },
+  {
+    "question": "Which section of the FD&C Act is referenced regarding manufacturers' responsibilities for cybersecurity processes and procedures?",
+    "chunk_id": "cybersecurity_2025_parent_25"
+  },
+  {
+    "question": "What specific sections of the FD&C Act are referenced regarding device labeling and misbranding in relation to cybersecurity risks?",
+    "chunk_id": "cybersecurity_2025_child_26"
+  },
+  {
+    "question": "Why does the FDA believe informing users of security information through labeling is important for devices with cybersecurity risks?",
+    "chunk_id": "cybersecurity_2025_child_26"
+  },
+  {
+    "question": "What is the FDA's general recommendation for complying with labeling requirements for devices with cybersecurity risks?",
+    "chunk_id": "cybersecurity_2025_child_26"
+  },
+  {
+    "question": "What specific elements should be included in a manufacturer's cybersecurity management plan according to FDA recommendations?",
+    "chunk_id": "cybersecurity_2025_child_27"
+  },
+  {
+    "question": "Why does the FDA recommend manufacturers submit cybersecurity management plans as part of their premarket submissions?",
+    "chunk_id": "cybersecurity_2025_child_27"
+  },
+  {
+    "question": "What is the FDA's recommendation regarding cybersecurity management plans for identifying and communicating vulnerabilities after device release?",
+    "chunk_id": "cybersecurity_2025_child_27"
+  },
+  {
+    "question": "What is the purpose of Section VII of this FDA guidance document regarding cybersecurity?",
+    "chunk_id": "cybersecurity_2025_parent_28"
+  },
+  {
+    "question": "Which specific devices are addressed with recommendations in Section VII of this guidance?",
+    "chunk_id": "cybersecurity_2025_parent_28"
+  },
+  {
+    "question": "Do manufacturers of cyber devices need to consider recommendations from other parts of this guidance, in addition to those in Section VII?",
+    "chunk_id": "cybersecurity_2025_parent_28"
+  },
+  {
+    "question": "Which specific premarket pathways necessitate compliance with Section 524B(a) of the FD&C Act for a cyber device?",
+    "chunk_id": "cybersecurity_2025_child_29"
+  },
+  {
+    "question": "Who is obligated to include cybersecurity information for a cyber device under Section 524B(a) of the FD&C Act?",
+    "chunk_id": "cybersecurity_2025_child_29"
+  },
+  {
+    "question": "What is the requirement for a person submitting a premarket application for a cyber device under section 524B(a) of the FD&C Act?",
+    "chunk_id": "cybersecurity_2025_child_29"
+  },
+  {
+    "question": "What are the specific criteria for a device to be classified as a 'cyber device' under Section 524B(c) of the FD&C Act?",
+    "chunk_id": "cybersecurity_2025_child_30"
+  },
+  {
+    "question": "How does the FDA interpret 'ability to connect to the internet' in the context of defining a 'cyber device'?",
+    "chunk_id": "cybersecurity_2025_child_30"
+  },
+  {
+    "question": "What types of software are included in the FDA's consideration of a 'cyber device' based on NIST definitions?",
+    "chunk_id": "cybersecurity_2025_child_30"
+  },
+  {
+    "question": "What documentation must manufacturers provide for applicable premarket submission types to comply with Section 524B of the FD&C Act?",
+    "chunk_id": "cybersecurity_2025_child_31"
+  },
+  {
+    "question": "Where are recommendations regarding documentation to support the requirements of Section 524B of the FD&C Act discussed?",
+    "chunk_id": "cybersecurity_2025_child_31"
+  },
+  {
+    "question": "What is the purpose of the documentation recommendations outlined in this section?",
+    "chunk_id": "cybersecurity_2025_child_31"
+  },
+  {
+    "question": "What specific section of the FD&C Act mandates cyber device manufacturers to submit a plan for postmarket cybersecurity vulnerabilities?",
+    "chunk_id": "cybersecurity_2025_parent_32"
+  },
+  {
+    "question": "What are some examples of coordinated vulnerability disclosure and related procedures that the FDA considers applicable for cyber device manufacturers?",
+    "chunk_id": "cybersecurity_2025_parent_32"
+  },
+  {
+    "question": "What does the FDA recommend a cyber device manufacturer's plan for postmarket cybersecurity vulnerabilities contain?",
+    "chunk_id": "cybersecurity_2025_parent_32"
+  },
+  {
+    "question": "What does the FDA consider to be 'related systems' when assessing the cybersecurity of cyber devices?",
+    "chunk_id": "cybersecurity_2025_parent_33"
+  },
+  {
+    "question": "Which section of the FD&C Act mandates manufacturers to design, develop, and maintain processes and procedures for cybersecurity assurance?",
+    "chunk_id": "cybersecurity_2025_parent_33"
+  },
+  {
+    "question": "What documentation should manufacturers use to demonstrate reasonable assurance of cybersecurity for cyber devices and related systems as per section 524B(b)(2) of the FD&C Act?",
+    "chunk_id": "cybersecurity_2025_parent_33"
+  },
+  {
+    "question": "What specific types of software components are required to be included in an SBOM for cyber devices, according to Section 524B(b)(3) of the FD&C Act?",
+    "chunk_id": "cybersecurity_2025_parent_34"
+  },
+  {
+    "question": "Which section of the FD&C Act mandates the provision of an SBOM by manufacturers of cyber devices?",
+    "chunk_id": "cybersecurity_2025_parent_34"
+  },
+  {
+    "question": "Where can manufacturers find recommendations for the information to include in SBOMs for cyber devices?",
+    "chunk_id": "cybersecurity_2025_parent_34"
+  },
+  {
+    "question": "What types of premarket submissions trigger the need to comply with Section 524B of the FD&C Act for a device modification?",
+    "chunk_id": "cybersecurity_2025_child_35"
+  },
+  {
+    "question": "How does the FDA's recommended information for cybersecurity requirements for device modifications generally vary?",
+    "chunk_id": "cybersecurity_2025_child_35"
+  },
+  {
+    "question": "Who needs to comply with the requirements in Section 524B of the FD&C Act when submitting a premarket submission for a device modification?",
+    "chunk_id": "cybersecurity_2025_child_35"
+  },
+  {
+    "question": "What types of changes to authentication or encryption algorithms might require a premarket submission due to cybersecurity impact?",
+    "chunk_id": "cybersecurity_2025_parent_36"
+  },
+  {
+    "question": "Where can I find information on documentation required for premarket submissions related to changes that may impact cybersecurity?",
+    "chunk_id": "cybersecurity_2025_parent_36"
+  },
+  {
+    "question": "What general categories of changes might impact cybersecurity and necessitate a premarket submission?",
+    "chunk_id": "cybersecurity_2025_parent_36"
+  },
+  {
+    "question": "What information should manufacturers of cyber devices provide for changes unlikely to impact cybersecurity, specifically regarding the plan described in section 524B(b)(1) of the FD&C Act?",
+    "chunk_id": "cybersecurity_2025_parent_37"
+  },
+  {
+    "question": "What are examples of changes generally considered unlikely to impact cybersecurity in the context of medical devices?",
+    "chunk_id": "cybersecurity_2025_parent_37"
+  },
+  {
+    "question": "For changes unlikely to impact cybersecurity, what information does the FDA recommend manufacturers provide to meet premarket submission requirements under section 524B of the FD&C Act?",
+    "chunk_id": "cybersecurity_2025_parent_37"
+  },
+  {
+    "question": "What does FDORA Section 3305(c) state regarding the Secretary's authority concerning the safety and effectiveness of devices and cybersecurity?",
+    "chunk_id": "cybersecurity_2025_child_38"
+  },
+  {
+    "question": "How does the FDA interpret the provision that a 'reasonable assurance of cybersecurity' can be part of the determination of a device's safety and effectiveness?",
+    "chunk_id": "cybersecurity_2025_child_38"
+  },
+  {
+    "question": "For which premarket pathways and authorizations is a determination of reasonable assurance of cybersecurity relevant?",
+    "chunk_id": "cybersecurity_2025_child_38"
+  },
+  {
+    "question": "What types of diagrams does the FDA recommend manufacturers provide to describe medical device system architecture and cybersecurity controls?",
+    "chunk_id": "cybersecurity_2025_child_39"
+  },
+  {
+    "question": "What specific details should architecture views in diagrams include regarding communication pathways between parts of a medical device system?",
+    "chunk_id": "cybersecurity_2025_child_39"
+  },
+  {
+    "question": "What is the purpose of providing diagrams in medical device submissions, according to FDA recommendations?",
+    "chunk_id": "cybersecurity_2025_child_39"
+  },
+  {
+    "question": "What information should manufacturers include in the system-level description and analysis for an architecture view, specifically regarding communication paths?",
+    "chunk_id": "cybersecurity_2025_child_40"
+  },
+  {
+    "question": "What examples of information does the FDA recommend for inclusion in security architecture views?",
+    "chunk_id": "cybersecurity_2025_child_40"
+  },
+  {
+    "question": "What types of assets should detailed diagrams and supporting explanatory text identify within a medical device system for security architecture views?",
+    "chunk_id": "cybersecurity_2025_child_40"
+  }
+]

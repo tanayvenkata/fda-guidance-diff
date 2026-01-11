@@ -1,0 +1,820 @@
+{
+  "summary": {
+    "total_changes": 28,
+    "by_type": {
+      "CLARIFICATION": 5,
+      "EXPANDED": 15,
+      "EDITORIAL": 1,
+      "NEW_REQUIREMENT": 4,
+      "REMOVED": 3
+    },
+    "by_impact": {
+      "HIGH": 8,
+      "MEDIUM": 14,
+      "LOW": 6
+    }
+  },
+  "changes": [
+    {
+      "change_type": "EXPANDED",
+      "summary": "The new version expands on the definition of software functions by introducing and defining 'Artificial Intelligence' and 'Machine Learning' as foundational concepts, and renames 'Machine Learning-Enabled Device Software Function' to 'Artificial Intelligence-Enabled Device Software Function' to reflect this broader scope.",
+      "impact": "HIGH",
+      "bm25_score": 119.00499337492974,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "A. Software Functions",
+        "hierarchy": [
+          "IV. Definitions",
+          "A. Software Functions"
+        ],
+        "pages": [
+          12
+        ],
+        "preview": "A. \nSoftware Functions \n219 \nDevice Software Function (DSF): A software function that meets the device definition in \n220 \nsection 201(h) of the FD&C Act.35,36 As discussed in other FDA guidances, the term \u201cfunction\u201d \n221 \nis a distinct purpose of the product, which could be the intended use or a su..."
+      },
+      "new_section": {
+        "heading": "A. Software Functions",
+        "hierarchy": [
+          "IV. Definitions",
+          "A. Software Functions"
+        ],
+        "pages": [
+          12
+        ],
+        "preview": "A. Software Functions \nArtificial Intelligence (AI): A machine-based system that can, for a given set of human-defined \nobjectives, make predictions, recommendations, or decisions influencing real or virtual \nenvironments. Artificial intelligence systems use machine- and human-based inputs to percei..."
+      }
+    },
+    {
+      "change_type": "NEW_REQUIREMENT",
+      "summary": "New content: I. Introduction",
+      "impact": "HIGH",
+      "bm25_score": 0.0,
+      "match_type": "new",
+      "new_section": {
+        "heading": "I. Introduction",
+        "hierarchy": [
+          "I. Introduction"
+        ],
+        "pages": [
+          5
+        ],
+        "preview": "..."
+      }
+    },
+    {
+      "change_type": "NEW_REQUIREMENT",
+      "summary": "New content: V. Policy for Predetermined Change Control Plans",
+      "impact": "HIGH",
+      "bm25_score": 0.0,
+      "match_type": "new",
+      "new_section": {
+        "heading": "V. Policy for Predetermined Change Control Plans",
+        "hierarchy": [
+          "V. Policy for Predetermined Change Control Plans"
+        ],
+        "pages": [
+          14
+        ],
+        "preview": "..."
+      }
+    },
+    {
+      "change_type": "NEW_REQUIREMENT",
+      "summary": "New content: F. Version Control and Maintenance of a PCCP for a Device",
+      "impact": "HIGH",
+      "bm25_score": 0.0,
+      "match_type": "new",
+      "new_section": {
+        "heading": "F. Version Control and Maintenance of a PCCP for a Device",
+        "hierarchy": [
+          "V. Policy for Predetermined Change Control Plans",
+          "F. Version Control and Maintenance of a PCCP for a Device"
+        ],
+        "pages": [
+          23,
+          24
+        ],
+        "preview": "F. \nVersion Control and Maintenance of a PCCP for a Device \nAt this time, as manufacturers gain experience developing and implementing PCCPs, FDA \nanticipates that review of a marketing submission that includes a PCCP will be interactive. It is \npossible that a PCCP submitted as part of a marketing ..."
+      }
+    },
+    {
+      "change_type": "NEW_REQUIREMENT",
+      "summary": "New content: A. Goals of the Description of Modifications Section",
+      "impact": "HIGH",
+      "bm25_score": 0.0,
+      "match_type": "new",
+      "new_section": {
+        "heading": "A. Goals of the Description of Modifications Section",
+        "hierarchy": [
+          "VI. Description of Modifications",
+          "A. Goals of the Description of Modifications Section"
+        ],
+        "pages": [
+          24,
+          25
+        ],
+        "preview": "A. Goals of the Description of Modifications Section  \nA dedicated Description of Modifications section in a PCCP should identify the specific, planned \nmodifications to the AI-DSF that the manufacturer intends to implement. The Description of \nModifications should include the specifications for the..."
+      }
+    },
+    {
+      "change_type": "REMOVED",
+      "summary": "Removed: I. Introduction",
+      "impact": "HIGH",
+      "bm25_score": 0.0,
+      "match_type": "removed",
+      "old_section": {
+        "heading": "I. Introduction",
+        "hierarchy": [
+          "I. Introduction"
+        ],
+        "pages": [
+          5
+        ],
+        "preview": "..."
+      }
+    },
+    {
+      "change_type": "REMOVED",
+      "summary": "Removed: V. Policy for Predetermined Change Control Plans",
+      "impact": "HIGH",
+      "bm25_score": 0.0,
+      "match_type": "removed",
+      "old_section": {
+        "heading": "V. Policy for Predetermined Change Control Plans",
+        "hierarchy": [
+          "V. Policy for Predetermined Change Control Plans"
+        ],
+        "pages": [
+          13
+        ],
+        "preview": "..."
+      }
+    },
+    {
+      "change_type": "REMOVED",
+      "summary": "Removed: A. Goals of the Description of Modifications Section",
+      "impact": "HIGH",
+      "bm25_score": 0.0,
+      "match_type": "removed",
+      "old_section": {
+        "heading": "A. Goals of the Description of Modifications Section",
+        "hierarchy": [
+          "VI. Description of Modifications",
+          "A. Goals of the Description of Modifications Section"
+        ],
+        "pages": [
+          20
+        ],
+        "preview": "A. \nGoals of the Description of Modifications Section  \n448 \nA dedicated Description of Modifications section in a PCCP identifies the specific, planned \n449 \nmodifications to the ML-DSF that the manufacturer intends to implement. The Description of \n450 \nModifications draws a \u201crange of FDA-authoriz..."
+      }
+    },
+    {
+      "change_type": "EXPANDED",
+      "summary": "The new version significantly expands on the definitions provided in the footnotes, introducing new terms like 'AI-enabled device' and 'AI-DSF' and referencing additional guidance documents.",
+      "impact": "MEDIUM",
+      "bm25_score": 243.99677707277232,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "II. Background",
+        "hierarchy": [
+          "II. Background"
+        ],
+        "pages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "preview": "II. Background \n55 \nIn April 2019, FDA published the Proposed Regulatory Framework for Modifications to \n56 \nArtificial Intelligence/Machine Learning (AI/ML)-Based Software as a Medical Device (SaMD) \n57 \n \n2 For the purposes of this guidance, \u201cmanufacturer\u201d is used in accordance with the definition..."
+      },
+      "new_section": {
+        "heading": "II. Background",
+        "hierarchy": [
+          "II. Background"
+        ],
+        "pages": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "preview": "II. Background \nIn April 2019, FDA published the \u201cProposed Regulatory Framework for Modifications to \nArtificial Intelligence/Machine Learning (AI/ML)-Based Software as a Medical Device (SaMD) \n- Discussion Paper and Request for Feedback\u201d (\u201c2019 discussion paper\u201d).5 The 2019 discussion \npaper descri..."
+      }
+    },
+    {
+      "change_type": "EXPANDED",
+      "summary": "The new version expands on the scope by explicitly including a combination of automatic and manual modifications, and clarifies that while the guidance is broadly applicable to AI-DSFs, many recommendations are tailored to ML-DSFs due to FDA's review experience.",
+      "impact": "MEDIUM",
+      "bm25_score": 191.22339386007425,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "III. Scope",
+        "hierarchy": [
+          "III. Scope"
+        ],
+        "pages": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "preview": "III. Scope \n147 \nThis draft guidance is applicable to ML-DSFs that the manufacturer intends to modify over time. \n148 \nThis includes ML-DSFs for which modifications to the ML model are implemented \n149 \nautomatically (i.e., for which the modifications are implemented automatically by software), as \n..."
+      },
+      "new_section": {
+        "heading": "III. Scope",
+        "hierarchy": [
+          "III. Scope"
+        ],
+        "pages": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "preview": "III. Scope \nThis guidance is applicable to AI-DSFs that the manufacturer intends to modify over time. This \nincludes AI-DSFs for which modifications to the AI model are implemented automatically (i.e., \nfor which the modifications are implemented automatically by software, also known as \n\u201ccontinuous..."
+      }
+    },
+    {
+      "change_type": "EXPANDED",
+      "summary": "The new version adds a new section for 'Test Data' and expands on the representativeness of training data to include intended environments, while also clarifying the FDA's stance on the term 'validation' in the context of tuning data.",
+      "impact": "MEDIUM",
+      "bm25_score": 243.85680889983388,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "B. Data Sets",
+        "hierarchy": [
+          "IV. Definitions",
+          "B. Data Sets"
+        ],
+        "pages": [
+          12,
+          13
+        ],
+        "preview": "B. \nData Sets \n228 \nTraining Data: These data are used by the ML-DSF manufacturer in procedures and ML \n229 \ntraining algorithms to build an ML model, including to define model weights, connections, and \n230 \ncomponents. Training the ML model happens after the exploratory phase of ML-DSF \n231 \ndevel..."
+      },
+      "new_section": {
+        "heading": "B. Data Sets",
+        "hierarchy": [
+          "IV. Definitions",
+          "B. Data Sets"
+        ],
+        "pages": [
+          12,
+          13
+        ],
+        "preview": "B. Data Sets \nTraining Data: These data are used by the manufacturer of an AI-DSF in procedures and \ntraining algorithms to build an AI model, including to define model weights, connections, and \n \n34 15 U.S.C. 9401(3). \n35 15 U.S.C. 9401(11). \n36 See footnote 1. \n37 Device software functions may in..."
+      }
+    },
+    {
+      "change_type": "EXPANDED",
+      "summary": "The new version significantly expands on the structure and required content of an authorized Predetermined Change Control Plan (PCCP) by outlining three specific sections: Description of Modifications, Modification Protocol, and Impact Assessment.",
+      "impact": "MEDIUM",
+      "bm25_score": 154.0269666168751,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "V. Policy for Predetermined Change Control Plans",
+        "hierarchy": [
+          "V. Policy for Predetermined Change Control Plans",
+          "V. Policy for Predetermined Change Control Plans"
+        ],
+        "pages": [
+          13,
+          14
+        ],
+        "preview": "V. Policy for Predetermined Change Control Plans  \n270 \nSoftware development is an iterative process, and FDA appreciates that manufacturers of device \n271 \nsoftware functions strive to continually improve and update their devices. Manufacturers should \n272 \nevaluate the impact of modifications to t..."
+      },
+      "new_section": {
+        "heading": "V. Policy for Predetermined Change Control Plans",
+        "hierarchy": [
+          "V. Policy for Predetermined Change Control Plans",
+          "V. Policy for Predetermined Change Control Plans"
+        ],
+        "pages": [
+          14,
+          15
+        ],
+        "preview": "V. Policy for Predetermined Change Control Plans  \nSoftware development is an iterative process, and FDA appreciates that manufacturers of device \nsoftware functions strive to continually improve and update their devices. Manufacturers should \nevaluate the impact of modifications to their devices an..."
+      }
+    },
+    {
+      "change_type": "EXPANDED",
+      "summary": "The new version significantly expands on the considerations for developing a PCCP, including specific details about intended use populations and environments, and more explicit requirements for the Description of Modifications and Impact Assessment.",
+      "impact": "MEDIUM",
+      "bm25_score": 141.4961230986266,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "A. Components of a PCCP",
+        "hierarchy": [
+          "V. Policy for Predetermined Change Control Plans",
+          "A. Components of a PCCP"
+        ],
+        "pages": [
+          14,
+          15
+        ],
+        "preview": "A. \nComponents of a PCCP \n310 \n \n40 Available at https://www.fda.gov/regulatory-information/search-fda-guidance-documents/deciding-when-submit-\n510k-software-change-existing-device.  \n41 Available at https://www.fda.gov/regulatory-information/search-fda-guidance-documents/deciding-when-submit-\n510k-..."
+      },
+      "new_section": {
+        "heading": "A. Components of a PCCP",
+        "hierarchy": [
+          "V. Policy for Predetermined Change Control Plans",
+          "A. Components of a PCCP"
+        ],
+        "pages": [
+          15
+        ],
+        "preview": "A. Components of a PCCP \nA PCCP should consist of a detailed Description of Modifications, a Modification Protocol, and \nan Impact Assessment (see Sections VI. \u2013 VIII. of this guidance) because these components are \nintended to provide FDA with information that will enable our review of the proposed..."
+      }
+    },
+    {
+      "change_type": "EXPANDED",
+      "summary": "The new version significantly expands on the types of marketing submissions appropriate for establishing a PCCP, particularly for AI-DSFs, and clarifies that submission types without an affirmative FDA decision are not suitable.",
+      "impact": "MEDIUM",
+      "bm25_score": 140.12936762881228,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "B. Establishing a PCCP",
+        "hierarchy": [
+          "V. Policy for Predetermined Change Control Plans",
+          "B. Establishing a PCCP"
+        ],
+        "pages": [
+          15,
+          16
+        ],
+        "preview": "B. \nEstablishing a PCCP \n324 \nPremarket authorization for an ML-DSF with a PCCP must be established through the 510(k) \n325 \npathway, De Novo pathway, or PMA pathway, as appropriate, as a PCCP must be reviewed and \n326 \nestablished as part of a marketing authorization for a device prior to a manufac..."
+      },
+      "new_section": {
+        "heading": "B. Establishing a PCCP",
+        "hierarchy": [
+          "V. Policy for Predetermined Change Control Plans",
+          "B. Establishing a PCCP"
+        ],
+        "pages": [
+          15,
+          16,
+          17
+        ],
+        "preview": "B. Establishing a PCCP \nPremarket authorization for an AI-DSF with a PCCP must be established through the PMA \npathway, 510(k) pathway, or De Novo pathway, as appropriate, as a PCCP must be reviewed and \nestablished as part of a marketing authorization48,49 for a device prior to a manufacturer \nimpl..."
+      }
+    },
+    {
+      "change_type": "EXPANDED",
+      "summary": "The new version provides more specific recommendations for manufacturers on how to submit modifications to a PCCP, including providing a summary of changes and considering specific submission types like a special 510(k).",
+      "impact": "MEDIUM",
+      "bm25_score": 175.9441538069294,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "E. Modifying a PCCP for an Authorized Device",
+        "hierarchy": [
+          "V. Policy for Predetermined Change Control Plans",
+          "E. Modifying a PCCP for an Authorized Device"
+        ],
+        "pages": [
+          19,
+          20
+        ],
+        "preview": "E. \nModifying a PCCP for an Authorized Device \n427 \nBecause the modifications described in the PCCP include device changes that would otherwise \n428 \nrequire a PMA supplement, De Novo submission, or new 510(k) premarket notification, at this \n429 \ntime, FDA believes that modifications to an authoriz..."
+      },
+      "new_section": {
+        "heading": "E. Modifying a Previously Authorized PCCP",
+        "hierarchy": [
+          "V. Policy for Predetermined Change Control Plans",
+          "E. Modifying a Previously Authorized PCCP"
+        ],
+        "pages": [
+          22,
+          23
+        ],
+        "preview": "E. Modifying a Previously Authorized PCCP \nFDA believes that modifications to an authorized PCCP will generally constitute changes to the \nAI-DSF that would otherwise require a new marketing submission.77 In other words, FDA \nanticipates that modifications to a PCCP will need to be reviewed and esta..."
+      }
+    },
+    {
+      "change_type": "EXPANDED",
+      "summary": "The new version expands on the description of modifications by adding a reference to appendices that provide examples and scenarios for implementing recommendations.",
+      "impact": "MEDIUM",
+      "bm25_score": 77.01595410711946,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "VI. Description of Modifications",
+        "hierarchy": [
+          "VI. Description of Modifications"
+        ],
+        "pages": [
+          20
+        ],
+        "preview": "VI. Description of Modifications \n441 \nAs introduced above, a description of each planned modification to an ML-DSF should be \n442 \nincluded in the Description of Modifications section of a PCCP. The detailed description should \n443 \ndescribe changes to the device characteristics and performance res..."
+      },
+      "new_section": {
+        "heading": "VI. Description of Modifications",
+        "hierarchy": [
+          "VI. Description of Modifications"
+        ],
+        "pages": [
+          24
+        ],
+        "preview": "VI. Description of Modifications \nA description of each planned modification to an AI-DSF should be included in the Description \nof Modifications section of a PCCP. The detailed description should describe specific changes to \nthe device characteristics and performance resulting from implementation ..."
+      }
+    },
+    {
+      "change_type": "EXPANDED",
+      "summary": "The new version expands on the types of modifications related to device inputs, providing more specific examples and clarifying the scope of acceptable changes.",
+      "impact": "MEDIUM",
+      "bm25_score": 279.82787002533047,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "C. Types of Modifications",
+        "hierarchy": [
+          "VI. Description of Modifications",
+          "C. Types of Modifications"
+        ],
+        "pages": [
+          21,
+          22
+        ],
+        "preview": "C. \nTypes of Modifications \n494 \nModifications that are appropriate for a PCCP include those that are intended to maintain or \n495 \nimprove the safety or effectiveness of the device. Modifications proposed within the Description \n496 \nof Modifications should be able to be verified and validated with..."
+      },
+      "new_section": {
+        "heading": "C. Types of Modifications",
+        "hierarchy": [
+          "VI. Description of Modifications",
+          "C. Types of Modifications"
+        ],
+        "pages": [
+          26,
+          27
+        ],
+        "preview": "C. Types of Modifications \nModifications that are appropriate for inclusion in a PCCP include those that are intended to \nmaintain or improve the safety or effectiveness of the device. Modifications should also be \nspecific, and should be able to be verified and validated. Types of modifications tha..."
+      }
+    },
+    {
+      "change_type": "EXPANDED",
+      "summary": "The new version expands on the content of the Modification Protocol by explicitly referencing Appendix A for detailed questions and considerations, and clarifies the QSR requirements for documenting changes.",
+      "impact": "MEDIUM",
+      "bm25_score": 179.01570017912988,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "VII. Modification Protocol",
+        "hierarchy": [
+          "VII. Modification Protocol"
+        ],
+        "pages": [
+          22
+        ],
+        "preview": "VII. Modification Protocol \n531 \nThe Modification Protocol includes the documentation describing the methods that will be \n532 \nfollowed when developing, validating, and implementing modifications delineated in the \n533 \nDescription of Modifications section of the PCCP. The Modification Protocol inc..."
+      },
+      "new_section": {
+        "heading": "VII. Modification Protocol",
+        "hierarchy": [
+          "VII. Modification Protocol"
+        ],
+        "pages": [
+          27
+        ],
+        "preview": "VII. Modification Protocol \nThe Modification Protocol should include the documentation describing the methods that will be \nfollowed when developing, validating, and implementing modifications delineated in the \nDescription of Modifications section of the PCCP. The Modification Protocol should also ..."
+      }
+    },
+    {
+      "change_type": "EXPANDED",
+      "summary": "The new version expands on the goals of the Modification Protocol by adding requirements for identifying the update process, communication/training plans, and ensuring anticipated risks and mitigation strategies are included in the Impact Assessment.",
+      "impact": "MEDIUM",
+      "bm25_score": 190.1053834634499,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "A. Goals of the Modification Protocol Section",
+        "hierarchy": [
+          "VII. Modification Protocol",
+          "A. Goals of the Modification Protocol Section"
+        ],
+        "pages": [
+          22,
+          23,
+          24
+        ],
+        "preview": "A. \nGoals of the Modification Protocol Section \n544 \nWhereas the Description of Modifications outlines the planned modifications to an ML-DSF, the \n545 \nModification Protocol describes the methods that will be followed when developing, validating, \n546 \nand implementing those modifications, to ensur..."
+      },
+      "new_section": {
+        "heading": "A. Goals of the Modification Protocol Section",
+        "hierarchy": [
+          "VII. Modification Protocol",
+          "A. Goals of the Modification Protocol Section"
+        ],
+        "pages": [
+          27,
+          28,
+          29
+        ],
+        "preview": "A. Goals of the Modification Protocol Section \nWhereas the Description of Modifications outlines the planned modifications to an AI-DSF, the \nModification Protocol should describe the methods that will be followed when developing, \nvalidating, and implementing those modifications, to ensure the devi..."
+      }
+    },
+    {
+      "change_type": "EXPANDED",
+      "summary": "The new version expands on data management practices by explicitly including 'tuning' data, clarifying data sequestration, and suggesting additional methods for bias mitigation.",
+      "impact": "MEDIUM",
+      "bm25_score": 277.0912036937314,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "B. Content of the Modification Protocol Section",
+        "hierarchy": [
+          "VII. Modification Protocol",
+          "B. Content of the Modification Protocol Section"
+        ],
+        "pages": [
+          24,
+          25,
+          26,
+          27
+        ],
+        "preview": "B. \nContent of the Modification Protocol Section \n602 \nAs part of their Modification Protocol, manufacturers should outline the methods for each \n603 \ncomponent described below. Example elements of each of the four Modification Protocol \n604 \ncomponents are provided in Appendix A.  \n605 \n \n606 \n(1) ..."
+      },
+      "new_section": {
+        "heading": "B. Content of the Modification Protocol Section",
+        "hierarchy": [
+          "VII. Modification Protocol",
+          "B. Content of the Modification Protocol Section"
+        ],
+        "pages": [
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "preview": "B. Content of the Modification Protocol Section \nTo achieve these goals, FDA recommends that a Modification Protocol outline the methods for \neach component described below. Example elements of each of the four Modification Protocol \ncomponents are provided in Appendix A.  \n \n(1) Data management pra..."
+      }
+    },
+    {
+      "change_type": "EXPANDED",
+      "summary": "The new version significantly expands on the example traceability table by providing a detailed, multi-column table with specific examples of methods and sections, whereas the old version only provided a textual description of the table's purpose.",
+      "impact": "MEDIUM",
+      "bm25_score": 239.99806348903437,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "C. Traceability Between the Description of Modifications",
+        "hierarchy": [
+          "VII. Modification Protocol",
+          "C. Traceability Between the Description of Modifications"
+        ],
+        "pages": [
+          27,
+          28
+        ],
+        "preview": "C. \nTraceability Between the Description of Modifications \n754 \nSection and the Modification Protocol Section \n755 \n \n78 Section 515C(a)(3) and (b)(3) of the FD&C Act. \n79 See 21 CFR 801.5, requiring that labeling include adequate directions for use including statements of all \nconditions, purposes,..."
+      },
+      "new_section": {
+        "heading": "C. Traceability Between the Description of Modifications",
+        "hierarchy": [
+          "VII. Modification Protocol",
+          "C. Traceability Between the Description of Modifications"
+        ],
+        "pages": [
+          33,
+          34
+        ],
+        "preview": "C. Traceability Between the Description of Modifications \nSection and the Modification Protocol Section \nThe PCCP should clearly delineate which parts of the Modification Protocol are applicable to \neach modification within the Description of Modifications. For a PCCP with multiple \nmodifications, t..."
+      }
+    },
+    {
+      "change_type": "EXPANDED",
+      "summary": "The new version expands on the requirements for an Impact Assessment by explicitly including 'unintended bias' as a risk to discuss and specifying 'verification and validation activities' within the Modification Protocol, and changing 'collective impact' to 'cumulative impact'.",
+      "impact": "MEDIUM",
+      "bm25_score": 256.6703911037352,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "VIII. Impact Assessment",
+        "hierarchy": [
+          "VIII. Impact Assessment"
+        ],
+        "pages": [
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43
+        ],
+        "preview": "VIII. \nImpact Assessment \n770 \nAn Impact Assessment, in the context of a PCCP, is the documentation of the assessment of the \n771 \nbenefits and risks of implementing a PCCP for an ML-DSF, as well as the mitigations of those \n772 \nrisks. The manufacturer\u2019s existing quality system should be used as th..."
+      },
+      "new_section": {
+        "heading": "VIII. Impact Assessment",
+        "hierarchy": [
+          "VIII. Impact Assessment"
+        ],
+        "pages": [
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49
+        ],
+        "preview": "VIII. \nImpact Assessment \nAn Impact Assessment in a PCCP is the documentation of the assessment of the benefits and \nrisks of implementing a PCCP for an AI-DSF, as well as the mitigations of those risks. The \nmanufacturer\u2019s existing quality system should be used as the framework in which to conduct ..."
+      }
+    },
+    {
+      "change_type": "CLARIFICATION",
+      "summary": "The new version clarifies the scope of the guidance by stating it's for 'AI-enabled devices' rather than specifically 'machine learning-enabled device software functions (ML-DSFs)', and removes the parenthetical definition of ML-DSFs.",
+      "impact": "LOW",
+      "bm25_score": 303.156178366685,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "I. Introduction",
+        "hierarchy": [
+          "I. Introduction",
+          "I. Introduction"
+        ],
+        "pages": [
+          5,
+          6
+        ],
+        "preview": "I. \nIntroduction \n17 \nFDA has a longstanding commitment to develop and apply innovative approaches to the \n18 \nregulation of medical device software and other digital health technologies to ensure their safety \n19 \nand effectiveness.1 As technology continues to advance all facets of healthcare, medi..."
+      },
+      "new_section": {
+        "heading": "I. Introduction",
+        "hierarchy": [
+          "I. Introduction",
+          "I. Introduction"
+        ],
+        "pages": [
+          5,
+          6
+        ],
+        "preview": "I. \nIntroduction \nFDA has a longstanding commitment to develop and apply innovative approaches to the \nregulation of medical device software and other digital health technologies to ensure their safety \nand effectiveness.1 As technology continues to advance all facets of healthcare, medical software..."
+      }
+    },
+    {
+      "change_type": "CLARIFICATION",
+      "summary": "The new version clarifies that PCCPs are specifically for AI-DSFs and updates the types of premarket submissions that would otherwise be required.",
+      "impact": "LOW",
+      "bm25_score": 202.7574366220119,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "C. Predetermined Change Control Plan",
+        "hierarchy": [
+          "IV. Definitions",
+          "C. Predetermined Change Control Plan"
+        ],
+        "pages": [
+          13
+        ],
+        "preview": "C. \nPredetermined Change Control Plan \n250 \nPredetermined Change Control Plan (PCCP): The documentation describing what \n251 \nmodifications will be made to the ML-DSF and how the modifications will be assessed. The \n252 \nmodifications described in the PCCP include device changes that would otherwise..."
+      },
+      "new_section": {
+        "heading": "C. Predetermined Change Control Plan",
+        "hierarchy": [
+          "IV. Definitions",
+          "C. Predetermined Change Control Plan"
+        ],
+        "pages": [
+          13,
+          14
+        ],
+        "preview": "C. Predetermined Change Control Plan \nPredetermined Change Control Plan (PCCP): The documentation describing what \nmodifications will be made to a device and how the modifications will be assessed. The \nmodifications described in the PCCP include device modifications that would otherwise require a \n..."
+      }
+    },
+    {
+      "change_type": "CLARIFICATION",
+      "summary": "The new version clarifies the required title and version number for the PCCP section and refines the language regarding references to the PCCP section and the assessment criteria.",
+      "impact": "LOW",
+      "bm25_score": 179.6710754319469,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "C. Identifying a PCCP in a Marketing Submission",
+        "hierarchy": [
+          "V. Policy for Predetermined Change Control Plans",
+          "C. Identifying a PCCP in a Marketing Submission"
+        ],
+        "pages": [
+          16,
+          17
+        ],
+        "preview": "C. \nIdentifying a PCCP in a Marketing Submission \n353 \nThe PCCP should be included as a standalone section within the marketing submission. \n354 \nAdditionally, it should be prominently included and discussed in the cover letter and included in \n355 \nthe marketing submission\u2019s table of contents as \u201cP..."
+      },
+      "new_section": {
+        "heading": "C. Identifying a PCCP in a Marketing Submission",
+        "hierarchy": [
+          "V. Policy for Predetermined Change Control Plans",
+          "C. Identifying a PCCP in a Marketing Submission"
+        ],
+        "pages": [
+          17,
+          18,
+          19
+        ],
+        "preview": "C. Identifying a PCCP in a Marketing Submission \nThe PCCP should be included as a standalone section within the marketing submission, with a \ntitle and version number. Additionally, it should be prominently included and discussed in the \ncover letter and included in the marketing submission\u2019s table ..."
+      }
+    },
+    {
+      "change_type": "CLARIFICATION",
+      "summary": "The new version clarifies the expectation for manufacturers to follow their authorized PCCP and applicable legal requirements, and explicitly states that FDA considers a modification consistent with the PCCP under specific conditions.",
+      "impact": "LOW",
+      "bm25_score": 149.41904089688356,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "D. Utilizing an Authorized PCCP to Implement Device",
+        "hierarchy": [
+          "V. Policy for Predetermined Change Control Plans",
+          "D. Utilizing an Authorized PCCP to Implement Device"
+        ],
+        "pages": [
+          17,
+          18,
+          19
+        ],
+        "preview": "D. \nUtilizing an Authorized PCCP to Implement Device \n380 \nModifications \n381 \nOnce a PCCP has been reviewed and established through a marketing submission, the PCCP is \n382 \nconsidered part of the marketing authorization. In general, a PCCP should be evaluated within \n383 \nthe existing risk managem..."
+      },
+      "new_section": {
+        "heading": "D. Utilizing an Authorized PCCP to Implement Device",
+        "hierarchy": [
+          "V. Policy for Predetermined Change Control Plans",
+          "D. Utilizing an Authorized PCCP to Implement Device"
+        ],
+        "pages": [
+          19,
+          20,
+          21,
+          22
+        ],
+        "preview": "D. Utilizing an Authorized PCCP to Implement Device \nModifications \nFDA expects manufacturers to follow their authorized PCCP, and manufacturers are required to \nfollow applicable legal requirements regarding the device and its authorized PCCP. In general, a \nPCCP should be evaluated within the exis..."
+      }
+    },
+    {
+      "change_type": "CLARIFICATION",
+      "summary": "The new version clarifies the reference to labeling changes by specifying 'labeling sections' and providing a more precise section number for the Modification Protocol.",
+      "impact": "LOW",
+      "bm25_score": 204.9584637767561,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "B. Content of the Description of Modifications Section",
+        "hierarchy": [
+          "VI. Description of Modifications",
+          "B. Content of the Description of Modifications Section"
+        ],
+        "pages": [
+          20,
+          21
+        ],
+        "preview": "B. \nContent of the Description of Modifications Section \n460 \nThe Description of Modifications should enumerate the list of individual proposed device \n461 \nmodifications discussed in the PCCP, as well as the specific rationale for the change to each part \n462 \nof the ML-DSF that is planned to be mo..."
+      },
+      "new_section": {
+        "heading": "B. Content of the Description of Modifications Section",
+        "hierarchy": [
+          "VI. Description of Modifications",
+          "B. Content of the Description of Modifications Section"
+        ],
+        "pages": [
+          25,
+          26
+        ],
+        "preview": "B. Content of the Description of Modifications Section \nTo achieve these goals, FDA recommends that the Description of Modifications enumerate the \nlist of individual proposed device modifications discussed in the PCCP, as well as the specific \nrationale for the change to each part of the AI-DSF tha..."
+      }
+    },
+    {
+      "change_type": "EDITORIAL",
+      "summary": "The line numbers '217' and '218' were removed from the new version.",
+      "impact": "LOW",
+      "bm25_score": 32.459811150277964,
+      "match_type": "matched",
+      "old_section": {
+        "heading": "IV. Definitions",
+        "hierarchy": [
+          "IV. Definitions"
+        ],
+        "pages": [
+          12
+        ],
+        "preview": "IV. Definitions  \n217 \nThis section defines certain terms as they are used for the purposes of this guidance. \n218..."
+      },
+      "new_section": {
+        "heading": "IV. Definitions",
+        "hierarchy": [
+          "IV. Definitions"
+        ],
+        "pages": [
+          12
+        ],
+        "preview": "IV. Definitions \nThis section defines certain terms as they are used for purposes of this guidance...."
+      }
+    }
+  ]
+}

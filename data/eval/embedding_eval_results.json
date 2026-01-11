@@ -1,0 +1,30 @@
+[
+  {
+    "model": "BAAI/bge-large-en-v1.5",
+    "mrr": 0.889570757880617,
+    "recall_at_k": 0.84037558685446,
+    "ndcg": 0.8494636518574661,
+    "num_queries": 71
+  },
+  {
+    "model": "BAAI/bge-m3",
+    "mrr": 0.8658618376928237,
+    "recall_at_k": 0.857981220657277,
+    "ndcg": 0.8577188891891632,
+    "num_queries": 71
+  },
+  {
+    "model": "BAAI/bge-base-en-v1.5",
+    "mrr": 0.8623407109322602,
+    "recall_at_k": 0.84037558685446,
+    "ndcg": 0.8426120951159904,
+    "num_queries": 71
+  },
+  {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "mrr": 0.8362843729040913,
+    "recall_at_k": 0.8697183098591549,
+    "ndcg": 0.8313379748437386,
+    "num_queries": 71
+  }
+]

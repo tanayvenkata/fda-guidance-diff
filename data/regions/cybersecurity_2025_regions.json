@@ -1,0 +1,362 @@
+[
+  {
+    "doc_id": "cybersecurity_2025",
+    "region_id": "cybersecurity_2025_sec1",
+    "section_hierarchy": [
+      "II. Scope"
+    ],
+    "pages": [
+      6,
+      7
+    ],
+    "char_range": [
+      11790,
+      14727
+    ],
+    "heading_text": "II. Scope",
+    "level": 1,
+    "text_preview": "II. Scope  This guidance is applicable to devices with cybersecurity considerations, including but not limited  to devices that include a device software function1 or that contain software (including "
+  },
+  {
+    "doc_id": "cybersecurity_2025",
+    "region_id": "cybersecurity_2025_sec2",
+    "section_hierarchy": [
+      "III. Background"
+    ],
+    "pages": [
+      7,
+      8,
+      9
+    ],
+    "char_range": [
+      14727,
+      22271
+    ],
+    "heading_text": "III. Background",
+    "level": 1,
+    "text_preview": "III. Background   FDA recognizes that medical device cybersecurity is a shared responsibility among interested  parties throughout the use environment of the medical device system, including healthcar"
+  },
+  {
+    "doc_id": "cybersecurity_2025",
+    "region_id": "cybersecurity_2025_sec3",
+    "section_hierarchy": [
+      "IV. General Principles"
+    ],
+    "pages": [
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "char_range": [
+      22271,
+      37009
+    ],
+    "heading_text": "IV. General Principles",
+    "level": 1,
+    "text_preview": "IV. General Principles  This section provides general principles for device cybersecurity relevant to device  manufacturers. The principles in this guidance are important to the improvement of device "
+  },
+  {
+    "doc_id": "cybersecurity_2025",
+    "region_id": "cybersecurity_2025_sec4",
+    "section_hierarchy": [
+      "V. Using an SPDF to Manage Cybersecurity Risks"
+    ],
+    "pages": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "char_range": [
+      37009,
+      95811
+    ],
+    "heading_text": "V. Using an SPDF to Manage Cybersecurity Risks",
+    "level": 1,
+    "text_preview": "V. Using an SPDF to Manage Cybersecurity Risks  The documentation recommended in this guidance is based on FDA\u2019s experience evaluating the  safety and effectiveness of devices with cybersecurity vulne"
+  },
+  {
+    "doc_id": "cybersecurity_2025",
+    "region_id": "cybersecurity_2025_sec5",
+    "section_hierarchy": [
+      "VI. Cybersecurity Transparency"
+    ],
+    "pages": [
+      31,
+      32,
+      33,
+      34
+    ],
+    "char_range": [
+      95811,
+      107254
+    ],
+    "heading_text": "VI. Cybersecurity Transparency",
+    "level": 1,
+    "text_preview": "VI. Cybersecurity Transparency  Cybersecurity transparency is critical to ensure safe and effective use and integration of devices  and systems.48 This transparency can be conveyed through both device"
+  },
+  {
+    "doc_id": "cybersecurity_2025",
+    "region_id": "cybersecurity_2025_sec6",
+    "section_hierarchy": [
+      "VII. Cyber Devices"
+    ],
+    "pages": [
+      34,
+      35,
+      36
+    ],
+    "char_range": [
+      107254,
+      113052
+    ],
+    "heading_text": "VII. Cyber Devices",
+    "level": 1,
+    "text_preview": "VII. Cyber Devices  This section identifies the cybersecurity information FDA considers to generally be necessary to  support obligations under section 524B of the FD&C Act for cyber devices. This sec"
+  },
+  {
+    "doc_id": "cybersecurity_2025",
+    "region_id": "cybersecurity_2025_sec7",
+    "section_hierarchy": [
+      "VII. Cyber Devices",
+      "A. Who is Required to Comply with Section 524B of the"
+    ],
+    "pages": [
+      35
+    ],
+    "char_range": [
+      107735,
+      108253
+    ],
+    "heading_text": "A. Who is Required to Comply with Section 524B of the",
+    "level": 2,
+    "text_preview": "A. Who is Required to Comply with Section 524B of the  FD&C Act  Under section 524B(a) of the FD&C Act, a person, including a manufacturer,52 who submits a  premarket application or submission under a"
+  },
+  {
+    "doc_id": "cybersecurity_2025",
+    "region_id": "cybersecurity_2025_sec8",
+    "section_hierarchy": [
+      "VII. Cyber Devices",
+      "B. Devices Subject to Section 524B of the FD&C Act"
+    ],
+    "pages": [
+      35,
+      36
+    ],
+    "char_range": [
+      108253,
+      112700
+    ],
+    "heading_text": "B. Devices Subject to Section 524B of the FD&C Act",
+    "level": 2,
+    "text_preview": "B. Devices Subject to Section 524B of the FD&C Act    Section 524B of the FD&C Act and its requirements apply to \u201ccyber devices.\u201d Section 524B(c)  of the FD&C Act defines a \u201ccyber device\u201d as a device "
+  },
+  {
+    "doc_id": "cybersecurity_2025",
+    "region_id": "cybersecurity_2025_sec9",
+    "section_hierarchy": [
+      "VII. Cyber Devices",
+      "C. Documentation Recommendations to Comply with"
+    ],
+    "pages": [
+      36
+    ],
+    "char_range": [
+      112700,
+      113052
+    ],
+    "heading_text": "C. Documentation Recommendations to Comply with",
+    "level": 2,
+    "text_preview": "C. Documentation Recommendations to Comply with  Section 524B of the FD&C Act  For applicable premarket submission types, manufacturers must provide documentation to  comply with the requirements unde"
+  },
+  {
+    "doc_id": "cybersecurity_2025",
+    "region_id": "cybersecurity_2025_sec10",
+    "section_hierarchy": [
+      "1. Plans and Procedures (Section 524B(b)(1))"
+    ],
+    "pages": [
+      36,
+      37,
+      38
+    ],
+    "char_range": [
+      113052,
+      120864
+    ],
+    "heading_text": "1. Plans and Procedures (Section 524B(b)(1))",
+    "level": 1,
+    "text_preview": "1. Plans and Procedures (Section 524B(b)(1))  Section 524B(b)(1) of the FD&C Act requires manufacturers of cyber devices to submit to FDA  \u201ca plan to monitor, identify, and address, as appropriate, in"
+  },
+  {
+    "doc_id": "cybersecurity_2025",
+    "region_id": "cybersecurity_2025_sec11",
+    "section_hierarchy": [
+      "2. Design, Develop, and Maintain Processes and"
+    ],
+    "pages": [
+      38,
+      39
+    ],
+    "char_range": [
+      120864,
+      122283
+    ],
+    "heading_text": "2. Design, Develop, and Maintain Processes and",
+    "level": 1,
+    "text_preview": "2. Design, Develop, and Maintain Processes and  Procedures to Provide a Reasonable Assurance of  Cybersecurity (Section 524B(b)(2))  Manufacturers of cyber devices must \u201cdesign, develop, and maintain "
+  },
+  {
+    "doc_id": "cybersecurity_2025",
+    "region_id": "cybersecurity_2025_sec12",
+    "section_hierarchy": [
+      "3. Software Bill of Materials (SBOM) (Section 524B(b)(3))"
+    ],
+    "pages": [
+      39
+    ],
+    "char_range": [
+      122283,
+      123733
+    ],
+    "heading_text": "3. Software Bill of Materials (SBOM) (Section 524B(b)(3))",
+    "level": 1,
+    "text_preview": "3. Software Bill of Materials (SBOM) (Section 524B(b)(3))  Section 524B(b)(3) of the FD&C Act requires manufacturers of cyber devices to provide an  SBOM, including commercial, open-source, and off-th"
+  },
+  {
+    "doc_id": "cybersecurity_2025",
+    "region_id": "cybersecurity_2025_sec13",
+    "section_hierarchy": [
+      "3. Software Bill of Materials (SBOM) (Section 524B(b)(3))",
+      "D. Modifications"
+    ],
+    "pages": [
+      39
+    ],
+    "char_range": [
+      122674,
+      123733
+    ],
+    "heading_text": "D. Modifications",
+    "level": 2,
+    "text_preview": "D. Modifications  As previously stated, the requirements under section 524B of the FD&C Act apply to a  manufacturer who submits an application or submission under any of the following pathways\u2014 510(k"
+  },
+  {
+    "doc_id": "cybersecurity_2025",
+    "region_id": "cybersecurity_2025_sec14",
+    "section_hierarchy": [
+      "1. Changes That May Impact Cybersecurity"
+    ],
+    "pages": [
+      39
+    ],
+    "char_range": [
+      123733,
+      124181
+    ],
+    "heading_text": "1. Changes That May Impact Cybersecurity",
+    "level": 1,
+    "text_preview": "1. Changes That May Impact Cybersecurity   In general, changes that may impact cybersecurity and may require premarket submission could  include changes to authentication or encryption algorithms, new"
+  },
+  {
+    "doc_id": "cybersecurity_2025",
+    "region_id": "cybersecurity_2025_sec15",
+    "section_hierarchy": [
+      "2. Changes Unlikely to Impact Cybersecurity"
+    ],
+    "pages": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+    ],
+    "char_range": [
+      124181,
+      189493
+    ],
+    "heading_text": "2. Changes Unlikely to Impact Cybersecurity",
+    "level": 1,
+    "text_preview": "2. Changes Unlikely to Impact Cybersecurity  In general, changes unlikely to impact cybersecurity could include changes in materials,  sterilization method changes, or a change to an algorithm without"
+  },
+  {
+    "doc_id": "cybersecurity_2025",
+    "region_id": "cybersecurity_2025_sec16",
+    "section_hierarchy": [
+      "2. Changes Unlikely to Impact Cybersecurity",
+      "E. Reasonable Assurance of Cybersecurity of Cyber"
+    ],
+    "pages": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+    ],
+    "char_range": [
+      127004,
+      189493
+    ],
+    "heading_text": "E. Reasonable Assurance of Cybersecurity of Cyber",
+    "level": 2,
+    "text_preview": "E. Reasonable Assurance of Cybersecurity of Cyber  Devices  Section 3305(c) of FDORA provides that nothing in section 524B of the FD&C Act \u201cshall be  construed to affect the Secretary\u2019s authority rela"
+  }
+]

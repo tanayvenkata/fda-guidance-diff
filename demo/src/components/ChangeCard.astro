@@ -1,0 +1,120 @@
+
+---
+import type { Change, ChangeType } from '../data/diffs';
+import { 
+  PlusCircle, 
+  MinusCircle, 
+  ShieldAlert, 
+  Maximize2, 
+  Info, 
+  FileText, 
+  Layers, 
+  ArrowRight 
+} from 'lucide-astro';
+
+interface Props {
+  change: Change;
+}
+
+const { change } = Astro.props;
+
+const icons: Record<ChangeType, any> = {
+  NEW: PlusCircle,
+  REMOVED: MinusCircle,
+  STRICTER: ShieldAlert,
+  EXPANDED: Maximize2,
+  CLARIFICATION: Info,
+  EDITORIAL: FileText,
+  RESTRUCTURED: Layers,
+  MORE_LENIENT: ArrowRight // Fallback
+};
+
+const Icon = icons[change.classification] || Info;
+
+// Format page numbers for display
+const formatPages = (pages?: number[]) => {
+  if (!pages || pages.length === 0) return null;
+  if (pages.length === 1) return `p. ${pages[0]}`;
+  return `pp. ${pages[0]}-${pages[pages.length - 1]}`;
+};
+
+// Subtle monochromatic styling based on classification
+// Using stone palette as requested, distinguishing via subtle variation and weight
+const getBadgeStyles = (type: ChangeType) => {
+  switch (type) {
+    case 'NEW': return 'bg-stone-900 text-stone-50'; // High contrast for NEW
+    case 'REMOVED': return 'bg-stone-200 text-stone-600 line-through decoration-stone-400';
+    case 'STRICTER': return 'bg-stone-800 text-stone-100 border border-stone-600';
+    case 'EXPANDED': return 'bg-stone-100 text-stone-900 border border-stone-300';
+    default: return 'bg-stone-50 text-stone-600 border border-stone-200';
+  }
+};
+---
+
+<div class="change-card group relative p-6 bg-white border border-stone-200 rounded-lg shadow-sm hover:shadow-md transition-all duration-200" data-classification={change.classification} data-impact={change.impact}>
+  <div class="flex items-start justify-between mb-3">
+    <div class="flex items-center gap-2">
+      <span class={`p-1 rounded-full ${change.classification === 'STRICTER' ? 'bg-stone-100' : ''}`}>
+        <Icon class="w-4 h-4 text-stone-600" />
+      </span>
+      <span class={`px-2 py-0.5 text-xs font-semibold tracking-wide rounded ${getBadgeStyles(change.classification)}`}>
+        {change.classification}
+      </span>
+      {change.impact === 'HIGH' && (
+        <span class="px-2 py-0.5 text-xs font-medium text-stone-500 bg-stone-100 border border-stone-200 rounded">
+          HIGH IMPACT
+        </span>
+      )}
+    </div>
+  </div>
+
+  <div class="mb-4">
+    {change.section && (
+      <p class="text-xs text-stone-400 font-medium uppercase tracking-wider mb-1">{change.section}</p>
+    )}
+    <h3 class="text-lg font-medium text-stone-900 leading-tight">
+      {change.summary}
+    </h3>
+  </div>
+
+  {(change.before || change.after) && (
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4 pt-4 border-t border-stone-100">
+      {/* Before column - empty placeholder if no before content */}
+      <div class="before-block">
+        {change.before ? (
+          <>
+            <p class="text-[10px] text-stone-400 font-semibold mb-1 uppercase flex items-center gap-2">
+              Before
+              {formatPages(change.beforePages) && (
+                <span class="font-normal text-stone-300">({formatPages(change.beforePages)})</span>
+              )}
+            </p>
+            <div class="text-sm text-stone-500 font-mono bg-stone-50 p-2 rounded border border-stone-100 leading-relaxed">
+              {change.before}
+            </div>
+          </>
+        ) : (
+          <div class="hidden md:block text-xs text-stone-300 italic">No previous content</div>
+        )}
+      </div>
+      {/* After column - always on the right */}
+      <div class="after-block">
+        {change.after ? (
+          <>
+            <p class="text-[10px] text-stone-400 font-semibold mb-1 uppercase flex items-center gap-2">
+              After
+              {formatPages(change.afterPages) && (
+                <span class="font-normal text-stone-300">({formatPages(change.afterPages)})</span>
+              )}
+            </p>
+            <div class="text-sm text-stone-800 font-medium font-mono bg-stone-50 p-2 rounded border border-stone-200 leading-relaxed">
+              {change.after}
+            </div>
+          </>
+        ) : (
+          <div class="hidden md:block text-xs text-stone-300 italic">Content removed</div>
+        )}
+      </div>
+    </div>
+  )}
+</div>

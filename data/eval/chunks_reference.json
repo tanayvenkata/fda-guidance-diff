@@ -1,0 +1,532 @@
+[
+  {
+    "chunk_id": "cybersecurity_2025_parent_0",
+    "heading": "1. A Secure Product Development Framework (SPDF) may be one way to satisfy the",
+    "section_hierarchy": [
+      "1. A Secure Product Development Framework (SPDF) may be one way to satisfy the"
+    ],
+    "pages": [
+      3
+    ],
+    "text_preview": "1. \nA Secure Product Development Framework (SPDF) may be one way to satisfy the \nQS regulation .......................................................................................................................... 6 \nB. \nDesigning for Security ......................................................."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_1",
+    "heading": "2. Design, Develop, and Maintain Processes and Procedures to Provide a Reasonable",
+    "section_hierarchy": [
+      "2. Design, Develop, and Maintain Processes and Procedures to Provide a Reasonable"
+    ],
+    "pages": [
+      3,
+      4,
+      5
+    ],
+    "text_preview": "2. \nDesign, Develop, and Maintain Processes and Procedures to Provide a Reasonable \nAssurance of Cybersecurity (Section 524B(b)(2)) ............................................................... 34 \nContains Nonbinding Recommendations \n \n \n3. \nSoftware Bill of Materials (SBOM) (Section 524B(b)(3)) ..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_2",
+    "heading": "I. Introduction",
+    "section_hierarchy": [
+      "I. Introduction"
+    ],
+    "pages": [
+      5
+    ],
+    "text_preview": "..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_child_3",
+    "heading": "I. Introduction",
+    "section_hierarchy": [
+      "I. Introduction",
+      "I. Introduction"
+    ],
+    "pages": [
+      5,
+      6
+    ],
+    "text_preview": "I. \nIntroduction \nWith the increasing integration of wireless, Internet- and network-connected capabilities, \nportable media (e.g., USB or CD), and the frequent electronic exchange of medical device-\nrelated health information and other information, the need for robust cybersecurity controls to \nens..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_4",
+    "heading": "II. Scope",
+    "section_hierarchy": [
+      "II. Scope"
+    ],
+    "pages": [
+      6,
+      7
+    ],
+    "text_preview": "II. Scope \nThis guidance is applicable to devices with cybersecurity considerations, including but not limited \nto devices that include a device software function1 or that contain software (including firmware) \nor programmable logic. The guidance is not limited to devices that are network-enabled or..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_5",
+    "heading": "III. Background",
+    "section_hierarchy": [
+      "III. Background"
+    ],
+    "pages": [
+      7,
+      8,
+      9
+    ],
+    "text_preview": "III. Background  \nFDA recognizes that medical device cybersecurity is a shared responsibility among interested \nparties throughout the use environment of the medical device system, including healthcare \nfacilities, patients, healthcare providers, and manufacturers of medical devices. For the purpose..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_6",
+    "heading": "IV. General Principles",
+    "section_hierarchy": [
+      "IV. General Principles"
+    ],
+    "pages": [
+      9
+    ],
+    "text_preview": "IV. General Principles \nThis section provides general principles for device cybersecurity relevant to device \nmanufacturers. The principles in this guidance are important to the improvement of device \ncybersecurity and, when followed, are expected to have a positive impact on the safety and \neffecti..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_child_7",
+    "heading": "A. Cybersecurity is Part of Device Safety and the Quality",
+    "section_hierarchy": [
+      "IV. General Principles",
+      "A. Cybersecurity is Part of Device Safety and the Quality"
+    ],
+    "pages": [
+      9,
+      10
+    ],
+    "text_preview": "A. \nCybersecurity is Part of Device Safety and the Quality \nSystem Regulation \nDevice manufacturers must establish and follow quality systems to help ensure that their \nproducts consistently meet applicable requirements and specifications. The quality systems \nrequirements are found in the QS regula..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_8",
+    "heading": "1. A Secure Product Development Framework (SPDF) may be",
+    "section_hierarchy": [
+      "1. A Secure Product Development Framework (SPDF) may be"
+    ],
+    "pages": [
+      10,
+      11
+    ],
+    "text_preview": "1. \nA Secure Product Development Framework (SPDF) may be \none way to satisfy the QS regulation \nCybersecurity threats have the potential to exploit one or more vulnerabilities that could lead to \npatient harm. The greater the number of vulnerabilities that exist and/or are identified over time \nin a..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_child_9",
+    "heading": "B. Designing for Security",
+    "section_hierarchy": [
+      "1. A Secure Product Development Framework (SPDF) may be",
+      "B. Designing for Security"
+    ],
+    "pages": [
+      11
+    ],
+    "text_preview": "B. \nDesigning for Security \nWhen reviewing premarket submissions, FDA intends to assess device cybersecurity based on a \nnumber of factors, including, but not limited to, the device\u2019s ability to provide and implement the \nsecurity objectives below throughout the device architecture. The security obj..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_child_10",
+    "heading": "C. Transparency",
+    "section_hierarchy": [
+      "1. A Secure Product Development Framework (SPDF) may be",
+      "C. Transparency"
+    ],
+    "pages": [
+      11,
+      12
+    ],
+    "text_preview": "C. \nTransparency \nA lack of cybersecurity information, such as information necessary to integrate the device into \nthe use environment, as well as information needed by users to maintain the medical device \nsystem\u2019s cybersecurity over the device lifecycle, has the potential to affect the safety and ..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_child_11",
+    "heading": "D. Submission Documentation",
+    "section_hierarchy": [
+      "1. A Secure Product Development Framework (SPDF) may be",
+      "D. Submission Documentation"
+    ],
+    "pages": [
+      12,
+      13
+    ],
+    "text_preview": "D. \nSubmission Documentation \nDevice cybersecurity design and documentation are expected to scale with the cybersecurity risk \nof that device. Manufacturers should take into account the larger system in which the device may \nbe used. For example, a cybersecurity risk assessment performed on a simple..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_12",
+    "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+    "section_hierarchy": [
+      "V. Using an SPDF to Manage Cybersecurity Risks"
+    ],
+    "pages": [
+      13
+    ],
+    "text_preview": "..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_child_13",
+    "heading": "V. Using an SPDF to Manage Cybersecurity Risks",
+    "section_hierarchy": [
+      "V. Using an SPDF to Manage Cybersecurity Risks",
+      "V. Using an SPDF to Manage Cybersecurity Risks"
+    ],
+    "pages": [
+      13,
+      14
+    ],
+    "text_preview": "V. Using an SPDF to Manage Cybersecurity Risks \nThe documentation recommended in this guidance is based on FDA\u2019s experience evaluating the \nsafety and effectiveness of devices with cybersecurity vulnerabilities. However, sponsors may \nuse alternative approaches and provide different documentation so..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_child_14",
+    "heading": "A. Security Risk Management",
+    "section_hierarchy": [
+      "V. Using an SPDF to Manage Cybersecurity Risks",
+      "A. Security Risk Management"
+    ],
+    "pages": [
+      14,
+      15,
+      16
+    ],
+    "text_preview": "A. \nSecurity Risk Management \nTo fully account for cybersecurity risks in medical device systems, the safety and security risks \nof each device should be assessed within the context of the larger system in which the device \noperates. In the context of cybersecurity, security risk management processe..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_15",
+    "heading": "1. Threat Modeling",
+    "section_hierarchy": [
+      "1. Threat Modeling"
+    ],
+    "pages": [
+      16,
+      17
+    ],
+    "text_preview": "1. \nThreat Modeling  \nThreat modeling includes a process for identifying security objectives, risks, and vulnerabilities \nacross the medical device system, and then defining countermeasures to prevent, mitigate, \nmonitor, or respond to the effects of threats to the medical device system throughout i..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_16",
+    "heading": "2. Cybersecurity Risk Assessment",
+    "section_hierarchy": [
+      "2. Cybersecurity Risk Assessment"
+    ],
+    "pages": [
+      17,
+      18
+    ],
+    "text_preview": "2. \nCybersecurity Risk Assessment \nAs a part of security risk management, security risks and controls should be assessed for residual \nrisks as part of a cybersecurity risk assessment. Effective security risk assessments address the \nfact that cybersecurity-related failures can occur either intentio..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_17",
+    "heading": "3. Interoperability Considerations",
+    "section_hierarchy": [
+      "3. Interoperability Considerations"
+    ],
+    "pages": [
+      18,
+      19
+    ],
+    "text_preview": "3. \nInteroperability Considerations \nInteroperability is an important consideration when assessing the cybersecurity of the end-to-end \nmedical device system. As identified in FDA\u2019s guidance \u201cDesign Considerations and Pre-market \nSubmission Recommendations for Interoperable Medical Devices,\u201d hereaft..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_18",
+    "heading": "4. Third-Party Software Components",
+    "section_hierarchy": [
+      "4. Third-Party Software Components"
+    ],
+    "pages": [
+      19,
+      20,
+      21,
+      22
+    ],
+    "text_preview": "4. \nThird-Party Software Components \nAs discussed in FDA\u2019s guidance \u201cOff-The-Shelf (OTS) Software Use in Medical Devices,\u201d \nmedical devices commonly include third-party software components,33 including off-the-shelf \nand open source software. When these components are incorporated, security risks of..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_19",
+    "heading": "5. Security Assessment of Unresolved Anomalies",
+    "section_hierarchy": [
+      "5. Security Assessment of Unresolved Anomalies"
+    ],
+    "pages": [
+      22
+    ],
+    "text_preview": "5. \nSecurity Assessment of Unresolved Anomalies  \nFDA\u2019s Premarket Software Guidance recommends that device manufacturers provide a list of \nsoftware anomalies that exist in a product at the time of submission. For each anomaly, FDA \nrecommends that device manufacturers conduct an evaluation of the a..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_20",
+    "heading": "6. TPLC Security Risk Management",
+    "section_hierarchy": [
+      "6. TPLC Security Risk Management"
+    ],
+    "pages": [
+      22,
+      23
+    ],
+    "text_preview": "6. \nTPLC Security Risk Management \nCybersecurity risks may continue to be identified throughout the device\u2019s TPLC. Manufacturers \nshould ensure they have appropriate resources to identify, assess, and mitigate cybersecurity \nvulnerabilities as they are identified throughout the supported device life..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_child_21",
+    "heading": "B. Security Architecture",
+    "section_hierarchy": [
+      "6. TPLC Security Risk Management",
+      "B. Security Architecture"
+    ],
+    "pages": [
+      23,
+      24,
+      25
+    ],
+    "text_preview": "B. \nSecurity Architecture  \nManufacturers are responsible for identifying cybersecurity risks in their devices and the systems \nin which they expect those devices to operate, and implementing the appropriate controls to \nmitigate those risks. These risks may include those introduced by device relian..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_22",
+    "heading": "1. Implementation of Security Controls",
+    "section_hierarchy": [
+      "1. Implementation of Security Controls"
+    ],
+    "pages": [
+      25,
+      26
+    ],
+    "text_preview": "1. \nImplementation of Security Controls \nFDA considers the way in which a device addresses cybersecurity risks and the way in which the \ndevice responds when exposed to cybersecurity threats as functions of the device design. \nEffective cybersecurity relies upon security being \u201cbuilt in\u201d to a device..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_23",
+    "heading": "2. Security Architecture Views",
+    "section_hierarchy": [
+      "2. Security Architecture Views"
+    ],
+    "pages": [
+      26,
+      27,
+      28,
+      29
+    ],
+    "text_preview": "2. \nSecurity Architecture Views \nIn addition to the design control requirements,44 21 CFR 820.100 requires that manufacturers \nestablish and maintain procedures for implementing corrective and preventive action, which \nmust include, among other things, requirements for analyzing quality data to iden..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_child_24",
+    "heading": "C. Cybersecurity Testing",
+    "section_hierarchy": [
+      "2. Security Architecture Views",
+      "C. Cybersecurity Testing"
+    ],
+    "pages": [
+      29,
+      30,
+      31
+    ],
+    "text_preview": "C. \nCybersecurity Testing \nAs with other areas of product development, testing is used to demonstrate the effectiveness of \ndesign controls. While software development and cybersecurity are closely related disciplines, \ncybersecurity controls require testing beyond standard software verification and..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_25",
+    "heading": "VI. Cybersecurity Transparency",
+    "section_hierarchy": [
+      "VI. Cybersecurity Transparency"
+    ],
+    "pages": [
+      31
+    ],
+    "text_preview": "VI. Cybersecurity Transparency \nCybersecurity transparency is critical to ensure safe and effective use and integration of devices \nand systems.48 This transparency can be conveyed through both device labeling and the \nestablishment of manufacturer vulnerability management plans. However, different ..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_child_26",
+    "heading": "A. Labeling Recommendations for Devices with",
+    "section_hierarchy": [
+      "VI. Cybersecurity Transparency",
+      "A. Labeling Recommendations for Devices with"
+    ],
+    "pages": [
+      31,
+      32,
+      33,
+      34
+    ],
+    "text_preview": "A. \nLabeling Recommendations for Devices with \nCybersecurity Risks \nFDA regulates device labeling in several ways. For example, section 502(f) of the FD&C Act \nrequires that labeling include adequate directions for use. Under section 502(a)(1) of the FD&C \nAct, a medical device is deemed misbranded ..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_child_27",
+    "heading": "B. Cybersecurity Management Plans",
+    "section_hierarchy": [
+      "VI. Cybersecurity Transparency",
+      "B. Cybersecurity Management Plans"
+    ],
+    "pages": [
+      34
+    ],
+    "text_preview": "B. \nCybersecurity Management Plans \nRecognizing that cybersecurity risks evolve as technology evolves throughout a device\u2019s TPLC, \nFDA recommends that manufacturers establish a plan for how they will identify and \ncommunicate to the relevant parties the vulnerabilities that are identified after rele..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_28",
+    "heading": "VII. Cyber Devices",
+    "section_hierarchy": [
+      "VII. Cyber Devices"
+    ],
+    "pages": [
+      34,
+      35
+    ],
+    "text_preview": "VII. Cyber Devices \nThis section identifies the cybersecurity information FDA considers to generally be necessary to \nsupport obligations under section 524B of the FD&C Act for cyber devices. This section \nprovides recommendations specifically for cyber devices. Manufacturers of cyber devices should..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_child_29",
+    "heading": "A. Who is Required to Comply with Section 524B of the",
+    "section_hierarchy": [
+      "VII. Cyber Devices",
+      "A. Who is Required to Comply with Section 524B of the"
+    ],
+    "pages": [
+      35
+    ],
+    "text_preview": "A. Who is Required to Comply with Section 524B of the \nFD&C Act \nUnder section 524B(a) of the FD&C Act, a person, including a manufacturer,52 who submits a \npremarket application or submission under any of the following pathways\u2014510(k),53 PMA,54 \nPDP, De Novo, or HDE55\u2014for a device that meets the de..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_child_30",
+    "heading": "B. Devices Subject to Section 524B of the FD&C Act",
+    "section_hierarchy": [
+      "VII. Cyber Devices",
+      "B. Devices Subject to Section 524B of the FD&C Act"
+    ],
+    "pages": [
+      35,
+      36
+    ],
+    "text_preview": "B. Devices Subject to Section 524B of the FD&C Act   \nSection 524B of the FD&C Act and its requirements apply to \u201ccyber devices.\u201d Section 524B(c) \nof the FD&C Act defines a \u201ccyber device\u201d as a device that meets all of the following criteria \u201c(1) \nincludes software validated, installed, or authorized..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_child_31",
+    "heading": "C. Documentation Recommendations to Comply with",
+    "section_hierarchy": [
+      "VII. Cyber Devices",
+      "C. Documentation Recommendations to Comply with"
+    ],
+    "pages": [
+      36
+    ],
+    "text_preview": "C. Documentation Recommendations to Comply with \nSection 524B of the FD&C Act \nFor applicable premarket submission types, manufacturers must provide documentation to \ncomply with the requirements under section 524B of the FD&C Act. Recommendations \nregarding the documentation to support each of the ..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_32",
+    "heading": "1. Plans and Procedures (Section 524B(b)(1))",
+    "section_hierarchy": [
+      "1. Plans and Procedures (Section 524B(b)(1))"
+    ],
+    "pages": [
+      36,
+      37,
+      38
+    ],
+    "text_preview": "1. Plans and Procedures (Section 524B(b)(1)) \nSection 524B(b)(1) of the FD&C Act requires manufacturers of cyber devices to submit to FDA \n\u201ca plan to monitor, identify, and address, as appropriate, in a reasonable time, postmarket \ncybersecurity vulnerabilities and exploits, including coordinated vu..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_33",
+    "heading": "2. Design, Develop, and Maintain Processes and",
+    "section_hierarchy": [
+      "2. Design, Develop, and Maintain Processes and"
+    ],
+    "pages": [
+      38,
+      39
+    ],
+    "text_preview": "2. Design, Develop, and Maintain Processes and \nProcedures to Provide a Reasonable Assurance of \nCybersecurity (Section 524B(b)(2)) \nManufacturers of cyber devices must \u201cdesign, develop, and maintain processes and procedures to \nprovide a reasonable assurance that the device and related systems are ..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_34",
+    "heading": "3. Software Bill of Materials (SBOM) (Section 524B(b)(3))",
+    "section_hierarchy": [
+      "3. Software Bill of Materials (SBOM) (Section 524B(b)(3))"
+    ],
+    "pages": [
+      39
+    ],
+    "text_preview": "3. Software Bill of Materials (SBOM) (Section 524B(b)(3)) \nSection 524B(b)(3) of the FD&C Act requires manufacturers of cyber devices to provide an \nSBOM, including commercial, open-source, and off-the-shelf software components. To assist \nwith complying with this requirement, we recommend that a cy..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_child_35",
+    "heading": "D. Modifications",
+    "section_hierarchy": [
+      "3. Software Bill of Materials (SBOM) (Section 524B(b)(3))",
+      "D. Modifications"
+    ],
+    "pages": [
+      39
+    ],
+    "text_preview": "D. Modifications \nAs previously stated, the requirements under section 524B of the FD&C Act apply to a \nmanufacturer who submits an application or submission under any of the following pathways\u2014\n510(k), PMA, PDP, De Novo or HDE\u2014for a device that meets the definition of a cyber device. \nTherefore, a ..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_36",
+    "heading": "1. Changes That May Impact Cybersecurity",
+    "section_hierarchy": [
+      "1. Changes That May Impact Cybersecurity"
+    ],
+    "pages": [
+      39
+    ],
+    "text_preview": "1. Changes That May Impact Cybersecurity  \nIn general, changes that may impact cybersecurity and may require premarket submission could \ninclude changes to authentication or encryption algorithms, new connectivity features, or \nchanging software update process/mechanisms. For these types of changes,..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_parent_37",
+    "heading": "2. Changes Unlikely to Impact Cybersecurity",
+    "section_hierarchy": [
+      "2. Changes Unlikely to Impact Cybersecurity"
+    ],
+    "pages": [
+      39,
+      40
+    ],
+    "text_preview": "2. Changes Unlikely to Impact Cybersecurity \nIn general, changes unlikely to impact cybersecurity could include changes in materials, \nsterilization method changes, or a change to an algorithm without change to \narchitecture/software structure/connectivity.  \n \nFor these types of changes, FDA recomm..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_child_38",
+    "heading": "E. Reasonable Assurance of Cybersecurity of Cyber",
+    "section_hierarchy": [
+      "2. Changes Unlikely to Impact Cybersecurity",
+      "E. Reasonable Assurance of Cybersecurity of Cyber"
+    ],
+    "pages": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "text_preview": "E. Reasonable Assurance of Cybersecurity of Cyber \nDevices \nSection 3305(c) of FDORA provides that nothing in section 524B of the FD&C Act \u201cshall be \nconstrued to affect the Secretary\u2019s authority related to ensuring that there is a reasonable \nassurance of the safety and effectiveness of devices, wh..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_child_39",
+    "heading": "A. Diagrams",
+    "section_hierarchy": [
+      "2. Changes Unlikely to Impact Cybersecurity",
+      "A. Diagrams"
+    ],
+    "pages": [
+      51
+    ],
+    "text_preview": "A. \nDiagrams \nFDA recommends that manufacturers provide diagrams to help describe the medical device \nsystem architecture, interfaces, communication protocols, threats, and cybersecurity controls \nused throughout the system. Different diagramming methods can be used to describe the \narchitecture, in..."
+  },
+  {
+    "chunk_id": "cybersecurity_2025_child_40",
+    "heading": "B. Information Details for an Architecture View",
+    "section_hierarchy": [
+      "2. Changes Unlikely to Impact Cybersecurity",
+      "B. Information Details for an Architecture View"
+    ],
+    "pages": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+    ],
+    "text_preview": "B. \nInformation Details for an Architecture View \nFor each view described in Section V.B.2, manufacturers should provide a system-level \ndescription and analysis inclusive of end-to-end security analyses of all the communications in \nthe medical device system regardless of intended use. This should ..."
+  }
+]
